@@ -1,0 +1,23 @@
+[
+  "",
+  "Avoid inferring a narrow taste profile from a small, diverse viewing history.",
+  "Prioritize popular, well-known films when mainstream viewing patterns dominate.",
+  "Follow family-animation, spectacle, and franchise interests rather than focusing only on prestige films.",
+  "Spread recommendations across the major viewing modes, including prestige drama, horror, comedy, and blockbusters.",
+  "Group candidates by release period and favor periods close to the most recently watched films.",
+  "Estimate which film the user is most likely to watch next rather than inventing a coherent taste narrative.",
+  "Filter candidates by the inferred preferred release period before ranking them.",
+  "Extend action and thriller interests to related genres such as historical drama, war, espionage, and crime.",
+  "Consider star-led, mid-budget mainstream dramas and thrillers when these patterns appear in the history.",
+  "Give mid-tier and offbeat films as much attention as famous titles when the viewing history is eclectic.",
+  "Recognize explicit adult themes and dysfunctional relationships as distinct preference signals.",
+  "Match emotional themes such as loss, consequences, and sacrifice across the viewing history.",
+  "Consider overlooked films that are less famous, blend genres, or fall outside recent release periods.",
+  "Use candidate-set constraints to identify films that uniquely fit an inferred pattern, including obscure titles.",
+  "Test competing patterns involving directors, actors, decades, countries, ratings, keywords, and themes against the candidates.",
+  "Consider release period, cinematic movement, and director affinity together.",
+  "Distinguish willingness to watch subtitled films from a preference for them.",
+  "Infer the viewing-session pattern, such as mainstream rentals mixed with older classics, before ranking candidates.",
+  "Treat macabre, supernatural, and unsettling tones as distinct interests rather than reducing them to dark comedy.",
+  "Prioritize ensemble-driven, character-actor films centered on ordinary people when the history supports this pattern."
+]

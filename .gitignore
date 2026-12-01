@@ -1,0 +1,16 @@
+# Secrets & local environment
+.env
+.env.local
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Large model caches & temporary databases
+.cache/
+*.sqlite3
+*.tmp
+latest.pt
+fresh_requests.jsonl
+bert_items_v1.pt

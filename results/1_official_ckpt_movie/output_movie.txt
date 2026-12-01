@@ -1,0 +1,1476 @@
+Label:Harold and Maude
+Output: No pure documentary is in the candidate set, so I’ve weighted true-story/real-world dramas alongside your noir, comedy, crime, and sci-fi interests.
+
+1. **O Brother, Where Art Thou?** — crime/comedy/music blend that bridges *School of Rock* and *Road to Perdition*.
+2. **Memento** — acclaimed neo-noir mystery; fits *The Third Man* and *Road to Perdition*.
+3. **Ed Wood** — offbeat, acclaimed biopic/comedy matching your classic/cult taste.
+4. **Harold and Maude** — dark cult comedy-drama with eccentric humor similar to *School of Rock*.
+5. **Bob le flambeur** — classic French noir/crime film; very close in spirit to *The Third Man*.
+6. **The Last King of Scotland** — historical true-story drama; closest available match to your documentary interest.
+7. **The Magdalene Sisters** — based-on-true-events historical drama with real-world social resonance.
+8. **Invasion of the Body Snatchers** — classic sci-fi thriller; fits your *Star Wars* interest.
+9. **Manhattan** — acclaimed classic comedy-drama for your classic-cinema thread.
+10. **Men in Black** — sci-fi/comedy blockbuster that bridges *Star Wars* and *School of Rock*.
+
+
+
+Label:Montenegro
+Output: Based on your dark, psychological, art-house/noir streak—plus a real-life/documentary thread from *The Elephant Man*—I’d recommend these from the candidate set:
+
+1. **Burden of Dreams** — documentary on filmmaking obsession; a strong non-fiction complement to your art-house picks.
+2. **Du levande (You, the Living)** — absurdist, deadpan European art cinema.
+3. **Onibaba** — dark, erotic folk horror with striking atmosphere.
+4. **Duo luo tian shi (Fallen Angels)** — moody, stylish Hong Kong noir.
+5. **Pulp Fiction** — nonlinear crime storytelling with dark humor.
+6. **Montenegro** — provocative psychosexual art-house film.
+7. **Parasite** — dark social thriller with sharp tonal shifts.
+8. **A Handful of Dust** — British dark satire and period drama.
+9. **Get Shorty** — noirish crime comedy with sharp banter.
+10. **L'oeil de Vichy** — historical documentary for the non-fiction/real-life thread.
+
+
+
+Label:Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb
+Output: 1. **Contact** — idea-driven sci-fi that fits your interest in *I, Robot* and *THX 1138*.
+2. **Courage Under Fire** — a war drama from Edward Zwick, director of *The Last Samurai*.
+3. **The Conversation** — a paranoid 1970s thriller in the vein of *THX 1138*.
+4. **Get Shorty** — crime-comedy that bridges the tones of *Scarface* and *The School of Rock*.
+5. **Mean Girls** — a sharp school comedy from the same era as *The School of Rock*.
+6. **Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb** — classic satirical sci-fi/war film.
+7. **Armageddon** — mainstream sci-fi action matching the blockbuster side of *I, Robot*.
+8. **Robin Hood: Prince of Thieves** — historical adventure similar to *The Last Samurai*.
+9. **Blade** — sci-fi/action genre overlap with *I, Robot*.
+10. **Être et avoir** — a documentary about education, connecting to *The School of Rock* and your apparent interest in school/learning settings.
+
+
+
+Label:The Big Bounce
+Output: Top pick: **The Haunted Mansion** — it continues the Eddie Murphy family-fantasy-comedy thread after *Doctor Dolittle* and fits your recent family/fantasy viewing.
+
+1. The Haunted Mansion
+2. Hoodwinked!
+3. The New Adventures of Pippi Longstocking
+4. A Christmas Carol
+5. The Golden Voyage of Sinbad
+6. Old Yeller
+7. The Sure Thing
+8. For Love or Money
+9. I’m with Lucy
+10. Carrie
+
+
+
+Label:Get Smart
+Output: Based on your mix of sci-fi/adventure, dark stylized drama, crime thriller, and indie comedy-drama, here are 10 candidates to watch next:
+
+1. **Aliens** — A natural sci-fi/action follow-up to *WALL·E* and *Iron Man*, with tension closer to *No Country for Old Men*.
+2. **Innerspace** — Sci-fi adventure with comedy, bridging your interest in *WALL·E*, *Iron Man*, and *Juno*.
+3. **Get Smart** — Action-comedy that fits the *Iron Man* / *Juno* balance.
+4. **Road to Perdition** — Crime drama and thriller in the same serious vein as *No Country for Old Men*.
+5. **Death Proof** — Stylized action/thriller with a cult edge, matching your interest in darker, distinctive films like *Sweeney Todd*.
+6. **Secondhand Lions** — Warm adventure/comedy-drama that fits *The Fall* and *Juno*.
+7. **The Band's Visit** — Character-driven, quirky comedy-drama similar in spirit to *Juno*.
+8. **Runaway Train** — Tense action/adventure thriller aligned with *No Country for Old Men* and *Iron Man*.
+9. **Roman Holiday** — Classic comedy-drama/romance that complements *Juno*’s lighter character-focused side.
+10. **The Face of Another** — Visually striking sci-fi/fantasy drama that connects with *The Fall* and *WALL·E*.
+
+
+
+Label:The Cable Guy
+Output: Here are 10 recommendations from your candidate set, ranked roughly by fit with your taste:
+
+1. **On the Waterfront** — classic, acclaimed crime drama that fits your strong run of canonical classics.
+2. **Eastern Promises** — gritty crime thriller aligned with your Scorsese/Cronenberg-adjacent tastes.
+3. **Punch-Drunk Love** — offbeat romantic dramedy; fits your liking for indie/quirky films like *Eternal Sunshine* and *Lost in Translation*.
+4. **Lethal Weapon** — essential action/comedy pick matching your *Die Hard* and 80s–90s action streak.
+5. **Donzoko (The Lower Depths)** — Kurosawa classic; a natural follow-up to *Seven Samurai*.
+6. **Hung fan kui (Rumble in the Bronx)** — Jackie Chan action-comedy; fits your *Police Story 4* and martial-arts interests.
+7. **Yeopgijeogin geunyeo (My Sassy Girl)** — popular Korean romantic comedy; fits your foreign/quirky/rom-com mix.
+8. **eXistenZ** — Cronenberg sci-fi thriller; good for your *Matrix*, *Twelve Monkeys*, and *Donnie Darko* taste.
+9. **Children Underground** — powerful, real-life documentary; fits your interest in non-fiction/social-issue films.
+10. **Heidi Fleiss: Hollywood Madam** — investigative/celebrity-scandal documentary; similar to your documentary and Hollywood-industry interests.
+
+
+
+Label:Mr. Bean's Holiday
+Output: Based on the mix of music/comedy, action/adventure, western, and horror/thriller titles in your history, here are 10 recommendations from the candidate set:
+
+1. Bon Cop, Bad Cop
+2. Blue Thunder
+3. The Muppet Movie
+4. Spy Kids 2: Island of Lost Dreams
+5. In Her Shoes
+6. The Strangers
+7. Deep Blue Sea
+8. Teaching Mrs. Tingle
+9. The Missouri Breaks
+10. Neil Young: Heart of Gold
+
+
+
+Label:The Beverly Hillbillies
+Output: No pure documentaries are in the candidate set, so I’d lean on true-story/historical dramas and classic films that fit your mix of mystery, literary drama, biography, and travel/romance.
+
+1. **Sophie Scholl – Die letzten Tage** — A true-story historical drama with moral urgency, echoing *To Kill a Mockingbird* and *MacArthur*.
+2. **And Then There Were None** — A classic mystery that pairs well with *Manhattan Murder Mystery*.
+3. **An Angel at My Table** — A literary biopic and acclaimed drama, close to your interest in *To Kill a Mockingbird*.
+4. **Black Narcissus** — A classic, visually rich psychological drama for your prestige/classic-film streak.
+5. **All Quiet on the Western Front** — A landmark war drama that connects naturally to *MacArthur*.
+6. **Cross Creek** — A period biographical drama with literary and pastoral notes, fitting *Under the Tuscan Sun* and *To Kill a Mockingbird*.
+7. **Mighty Aphrodite** — A Woody Allen comedy that follows directly from *Manhattan Murder Mystery*.
+8. **Class Action** — A legal/moral drama that should appeal if *To Kill a Mockingbird*’s justice themes resonated.
+9. **Broken English** — An indie romantic self-discovery story that aligns with *Under the Tuscan Sun*.
+10. **Ran** — A grand historical epic for the serious, classic-cinema side of your list.
+
+
+
+Label:Babylon 5: The River of Souls
+Output: 1. **Babylon 5: The River of Souls** — Direct continuation of the Babylon 5 films you’ve been watching.
+2. **Manhunter** — Another adaptation of *Red Dragon*; strong fit for your crime/thriller tastes.
+3. **Men of Respect** — Crime-drama with John Turturro, connecting to *Clockers* and *Rounders*.
+4. **The Long Good Friday** — Gritty British gangster/crime classic.
+5. **The Hot Spot** — Neo-noir with a *Wild at Heart* / *The Postman Always Rings Twice* vibe.
+6. **The Panic in Needle Park** — Gritty 1970s crime/drama.
+7. **Body and Soul** — Classic boxing noir with corruption and moral tension.
+8. **Jingi naki tatakai** — Yakuza crime saga for your darker crime streak.
+9. **La nuit américaine** — A film-about-filmmaking choice that pairs well with *Adaptation.*
+10. **The Lost Boys** — 1980s cult genre pick that fits your action/horror/cult-film leanings.
+
+
+
+Label:Half Baked
+Output: Based on your mix of 1990s action, crime, sci-fi, dark comedy, and cult genre films, here are 10 recommendations from the candidate set:
+
+1. **Batman: Mask of the Phantasm** — Dark animated superhero noir; fits your interest in Batman Returns and Dark City.
+2. **Time After Time** — Sci-fi thriller with a clever premise; matches The X Files, Strange Days, and Dark City.
+3. **Deceiver** — Twisty 1990s crime thriller; aligns with The Usual Suspects, Snake Eyes, and Zero Effect.
+4. **Antitrust** — Tech/paranoia thriller; similar in spirit to The Net and Sneakers.
+5. **Running Scared** — 1980s action-comedy; fits your Rush Hour and Lethal Weapon 4 tastes.
+6. **Highlander III: The Sorcerer** — 1990s action-fantasy; matches Soldier and Escape from L.A.
+7. **Half Baked** — 1998 stoner comedy; fits the broad 90s comedy vibe of Dirty Work and Coneheads.
+8. **Heavy Metal 2000** — Sci-fi animation/action; pairs with Antz and Event Horizon.
+9. **Death Warrant** — Straightforward 90s action; fits your Lethal Weapon 4 and Soldier lane.
+10. **The Hurricane** — Real-life sports/legal drama with Denzel Washington; a good follow-up to He Got Game.
+
+
+
+Label:GoldenEye
+Output: 1. **Back to the Future** — best overall match: sci-fi adventure, comedy, and crowd-pleasing blockbuster tone like *Men in Black* and *Terminator 2*.
+2. **GoldenEye** — 1990s action-adventure spectacle similar to *Terminator 2*, *Men in Black*, and *The League of Extraordinary Gentlemen*.
+3. **Harry Potter and the Sorcerer's Stone** — family-friendly fantasy adventure that fits alongside *Babe* and *The League of Extraordinary Gentlemen*.
+4. **The Beach** — Leonardo DiCaprio adventure/drama, connecting to *Catch Me If You Can*.
+5. **Loser** — romantic comedy with Jason Biggs, a natural follow-up to *American Wedding* and *There’s Something About Mary*.
+6. **Music and Lyrics** — light romantic comedy matching your interest in comedies like *There’s Something About Mary*.
+7. **Beverly Hills Ninja** — broad physical comedy consistent with *American Wedding* and *There’s Something About Mary*.
+8. **The Westerner** — classic western option tied to your interest in *Maverick*.
+9. **Black Rain** — action thriller with a mainstream 1980s/90s blockbuster feel.
+10. **Delta Force 2: The Colombian Connection** — straightforward action pick for your *Terminator*/*Men in Black* action preferences.
+
+
+
+Label:Clueless
+Output: Based on your strong interest in classic Hollywood, Hitchcock, international cinema, literary adaptations, and acclaimed dramas, here are 10 candidates that best fit your viewing history:
+
+1. **Before Sunset** — dialogue-driven romantic drama similar to *Brief Encounter* and *Lost in Translation*.
+2. **Der Himmel über Berlin (Wings of Desire)** — poetic European art cinema that fits your international classics taste.
+3. **Young and Innocent** — an early Hitchcock, strongly aligned with your many Hitchcock films.
+4. **Divorzio all’italiana (Divorce Italian Style)** — a celebrated classic of Italian cinema with dark-comic bite.
+5. **La historia oficial (The Official Story)** — an Oscar-winning political/historical drama in the vein of *Missing* and *Judgment at Nuremberg*.
+6. **Mia aioniotita kai mia mera (Eternity and a Day)** — contemplative, acclaimed European art film.
+7. **Ningen no jôken (The Human Condition)** — epic Japanese anti-war drama suited to your interest in *Grand Illusion*, *Patton*, and *The Deer Hunter*.
+8. **The Importance of Being Earnest** — classic British literary comedy/adaptation.
+9. **She Wore a Yellow Ribbon** — John Ford Western, fitting your interest in *Fort Apache*, *Shane*, and *Unforgiven*.
+10. **Carrie** — canonical 1970s genre classic with ties to your interest in *Rosemary’s Baby* and *Whatever Happened to Baby Jane?*.
+
+
+
+Label:Raiders of the Lost Ark
+Output: 1. **Raiders of the Lost Ark** — the clear next pick; it completes the Indiana Jones series and matches the action-adventure tone.
+2. **Il buono, il brutto, il cattivo.** — epic quest/adventure energy with classic pulp appeal.
+3. **The Mission** — historical adventure drama with a grand, exotic setting.
+4. **Chûshingura** — historical samurai epic for a taste of large-scale adventure/drama.
+5. **V for Vendetta** — action-heavy, larger-than-life thriller.
+6. **True Romance** — pulpy crime/action with adventurous romance.
+7. **Magnum Force** — tough action/crime thriller.
+8. **Pickup on South Street** — classic noir thriller with suspense and intrigue.
+9. **Fahrenheit 451** — dystopian sci-fi with a quest/conspiracy feel.
+10. **I Still Know What You Did Last Summer** — a horror-leaning follow-up for your interest in *The Strangers*.
+
+
+
+Label:Slap Shot
+Output: Based on your mix of acclaimed crime/war dramas, foreign classics, biopics, and a few documentaries, here are 10 strong candidates:
+
+1. **Ikiru** — a humanist Japanese classic that fits your interest in high-quality foreign drama.
+2. **Stalker** — acclaimed philosophical sci-fi from Tarkovsky, matching your taste for ambitious international cinema.
+3. **Popiól i diament (Ashes and Diamonds)** — a classic Polish war/historical drama similar in seriousness to *Platoon* and *Mississippi Burning*.
+4. **Tasogare Seibei (The Twilight Samurai)** — a restrained, character-driven samurai drama with echoes of *Unforgiven*.
+5. **Key Largo** — a classic crime/noir thriller that fits your gangster and suspense streak.
+6. **Le corbeau** — a taut classic French thriller with the kind of moral tension found in *The Prestige*.
+7. **Sid and Nancy** — a music biopic/drug drama that pairs well with *Walk the Line* and *Trainspotting*.
+8. **Braveheart** — a large-scale historical epic that matches your interest in war and historical dramas.
+9. **V for Vendetta** — a political action-thriller with some overlap with *Wall Street* and *Blood Diamond*.
+10. **The Man Who Saw Tomorrow** — a documentary-style pick to reflect your interest in non-fiction and real-life/political stories.
+
+
+
+Label:The 13th Warrior
+Output: 1. **The Last Samurai** – historical action/drama in the vein of *Troy*.  
+2. **Say Anything...** – 1980s romantic comedy-drama matching your mix of romance and serious drama.  
+3. **Bird on a Wire** – action-comedy similar to *Terminal Velocity* and *After the Sunset*.  
+4. **Music and Lyrics** – mainstream romantic comedy fitting your lighter romance picks.  
+5. **American Pie** – popular 1990s comedy like *Coming to America* and *The Mighty Ducks*.  
+6. **The Golden Child** – Eddie Murphy fantasy-comedy with adventure elements.  
+7. **Enemy Mine** – 1980s sci-fi action/drama comparable to *I, Robot*.  
+8. **The 13th Warrior** – historical action-adventure for fans of *Troy*.  
+9. **Crooklyn** – family comedy-drama with themes echoing *The Color Purple*.  
+10. **The Young Poisoner's Handbook** – true-story dark comedy/drama, fitting your interest in real-life-inspired stories.
+
+
+
+Label:Holiday Inn
+Output: 1. **Abre los ojos** — Spanish-language romantic thriller; strongest match for *Y tu mamá también*.
+2. **Kika** — Spanish art-house comedy/drama with similar adult, character-driven appeal.
+3. **Jeremiah Johnson** — Rugged western/survival drama; fits *Open Range* and *Seabiscuit*.
+4. **Rio Lobo** — Classic western, directly aligned with *Open Range*.
+5. **All Night Long** — British music-centered classic; good follow-up to *The Red Shoes*.
+6. **Holiday Inn** — Classic musical romance; bridges *The Red Shoes* and lighter *American Wedding* tastes.
+7. **Igby Goes Down** — Coming-of-age dark comedy/drama; fits *Y tu mamá también* and *American Wedding*.
+8. **The Illusionist** — Period romance/mystery; matches the historical and dramatic appeal of *Seabiscuit*.
+9. **Pote tin Kyriaki** — Classic foreign-language music/romance/comedy; fits the art-house and musical strands.
+10. **Divorce Iranian Style** — Real-life documentary recommendation, given the true-story basis of *Seabiscuit* and the non-fiction hint.
+
+
+
+Label:The Nutty Professor
+Output: Based on your strong preference for comedy/romance and your recent Eddie Murphy/Jack Black streaks, here are 10 recommendations from the candidate set:
+
+1. The Nutty Professor
+2. Meet the Fockers
+3. The Breakfast Club
+4. Three Kings
+5. The Time Traveler's Wife
+6. Keeping Mum
+7. Men with Brooms
+8. The Ant Bully
+9. Rain Man
+10. Orphans of the Storm
+
+
+
+Label:Lethal Weapon
+Output: 1. **Fargo** — dark crime/comedy fit for your mix of *Falling Down*, *Road to Perdition*, and *Sling Blade*.
+2. **Enchanted** — fantasy/rom-com/musical crossover matching *Shrek 2*, *Harry Potter*, *Mary Poppins*, and *The Sound of Music*.
+3. **The Pianist** — historical drama aligned with *Schindler’s List* and *Road to Perdition*.
+4. **Heathers** — dark comedy similar in spirit to *Donnie Darko*, *Shaun of the Dead*, and *Scary Movie*.
+5. **Slaughterhouse-Five** — genre-bending sci-fi/drama for fans of *Donnie Darko* and *Pi*.
+6. **The Manchurian Candidate** — political thriller matching *V for Vendetta*, *Equilibrium*, and *The Sixth Sense*.
+7. **Swingers** — 1990s indie comedy that fits alongside *Mallrats* and *Shaun of the Dead*.
+8. **Ghostbusters II** — mainstream sci-fi/fantasy comedy matching your *Batman*, *Star Wars*, and *Shrek 2* tastes.
+9. **Dragonslayer** — fantasy/adventure rec for your *Lord of the Rings*, *Narnia*, and *Harry Potter* interest.
+10. **The Pervert’s Guide to Cinema** — documentary/educational pick suited to a broad film watcher interested in how cinema works.
+
+
+
+Label:Io speriamo che me la cavo
+Output: 1. **Io speriamo che me la cavo** — closest match to your strong Italian cinema streak, especially Italian comedy/drama.
+2. **Bande à part** — a European art-cinema classic that fits your Fellini/Visconti/classic European taste.
+3. **Fukushû suru wa ware ni ari (Vengeance Is Mine)** — acclaimed international crime drama with art-house and dark realist appeal.
+4. **The Birds** — a canonical suspense classic that fits your interest in major mid-century cinema.
+5. **La morte vivante** — French horror that connects with your *Dellamorte Dellamore* / Argento strand.
+6. **Dangerous Liaisons** — a period costume drama with moral intrigue, akin to *Il gattopardo*.
+7. **La historia oficial** — historical-political drama similar in seriousness to *La notte di San Lorenzo* and *La ciociara*.
+8. **Altered States** — visually experimental genre cinema for your *8½* / *La sindrome di Stendhal* / horror-adjacent tastes.
+9. **Bell Book and Candle** — a lighter fantasy romantic comedy that can balance your Italian commedia/fantasy titles.
+10. **The Brandon Teena Story** — documentary recommendation for a real-life, serious non-fiction watch.
+
+
+
+Label:A Beautiful Mind
+Output: 1. **Danny the Dog** — closest match to your Jet Li/martial-arts action history.
+2. **The Whole Nine Yards** — crime comedy with action-adjacent appeal.
+3. **Highwaymen** — fast-paced crime/action thriller.
+4. **Bad Company** — action-comedy in the vein of *National Security*.
+5. **City by the Sea** — gritty crime drama with a cast connection to *Wrong Turn*.
+6. **Dark City** — sci-fi noir that fits your *Starship Troopers* side.
+7. **Rollerball** — sci-fi/action spectacle.
+8. **Extreme Ops** — high-energy action/adventure.
+9. **Do the Right Thing** — socially conscious crime/drama, good if *Bowling for Columbine* appealed.
+10. **The Greatest Game Ever Played** — true-story drama for the real-life/historical angle.
+
+
+
+Label:Dumbo
+Output: 1. Rupan sansei: Kariosutoro no shiro  
+2. Resident Evil: Extinction  
+3. The Scorpion King  
+4. Open Season  
+5. Dumbo  
+6. RoboCop 2  
+7. The Neverending Story III  
+8. Twice Upon a Time  
+9. Night of the Comet  
+10. Children of the Damned
+
+
+
+Label:That Thing You Do!
+Output: Based on your mix of indie, crime, foreign-language, dark comedy, cult thrillers, and documentaries, here are 10 recommendations from the candidate set:
+
+1. Gongdong gyeongbi guyeok JSA — tense, acclaimed Korean thriller with broad appeal if you liked foreign-language mystery/crime.
+2. Deep Cover — stylish 1990s crime thriller that fits your Pulp Fiction/Traffic/Boogie Nights streak.
+3. Midnight Express — gritty, intense true-story prison drama for your darker classic-drama interests.
+4. A Guide to Recognizing Your Saints — rough-edged American indie coming-of-age/crime drama.
+5. Miracle Mile — cult 1980s apocalyptic thriller with a Donnie Darko/Twelve Monkeys vibe.
+6. The Decline of Western Civilization Part II: The Metal Years — music documentary fitting your documentary and 1980s/cult interests.
+7. Dear Jesse — political/real-life documentary likely to appeal given Bowling for Columbine and Fahrenheit 9/11.
+8. Nurse Betty — dark crime comedy with the offbeat tone of Fargo/Heathers.
+9. Blade — comic-book action/horror that fits your X-Men/Spider-Man/Matrix-era tastes.
+10. The Magnificent Seven — classic western and natural companion to Seven Samurai.
+
+
+
+Label:Suspiria
+Output: 1. Fever Pitch  
+2. Suspiria  
+3. El orfanato  
+4. Taxidermia  
+5. My Boyfriend's Back  
+6. Eating Raoul  
+7. Working Girl  
+8. Heights  
+9. Pecker  
+10. Mystery Science Theater 3000: The Movie
+
+
+
+Label:Honey I Blew Up the Kid
+Output: 1. **Thank You for Smoking** — sharp satire and dark comedy that fits your interest in films like *Team America* and *Down with Love*.
+2. **This Is Spinal Tap** — a classic mockumentary/satire with the same offbeat comedy energy as *Team America*.
+3. **Bowfinger** — a mainstream Hollywood comedy/satire that should appeal to fans of *Meet the Fockers* and *Mr. Deeds*.
+4. **Foreign Correspondent** — another Alfred Hitchcock spy thriller, closely matching your interest in *The 39 Steps*.
+5. **From Dusk Till Dawn** — genre-mixing horror/action/comedy that connects with *Scream 3* while adding a dark-comic twist.
+6. **I'm No Angel** — a classic romantic comedy with screwball charm, similar in spirit to *Down with Love*.
+7. **Sunshine Cleaning** — an offbeat comedy-drama with family and romantic elements that fits your lighter mainstream tastes.
+8. **Shall We Dance** — a romantic comedy/drama that should appeal to fans of *Never Been Kissed* and *Down with Love*.
+9. **Friday** — a popular 1990s comedy that fits your broad mainstream comedy viewing.
+10. **The Last of the Mohicans** — a classic adventure/romance with the kind of older-film appeal suggested by *The 39 Steps*.
+
+
+
+Label:The Quiet Man
+Output: Based on your mix of classic prestige drama, international/social-realist films, indie character studies, and occasional action/fantasy, here are 10 candidates I’d recommend:
+
+1. **Network** — classic, sharply written social drama.
+2. **Manon des sources** — French art-house drama, close in spirit to *Trois couleurs: Rouge*.
+3. **Salaam Bombay!** — international social-realist drama with strong real-life resonance.
+4. **Gone Baby Gone** — morally complex crime drama, fitting your interest in *Boys Don’t Cry*.
+5. **You Can Count on Me** — acclaimed indie character drama.
+6. **The Quiet Man** — classic romance/drama with old-Hollywood appeal.
+7. **Whale Rider** — culturally grounded coming-of-age drama.
+8. **Gloria** — strong female-led crime drama/thriller.
+9. **To Sir, with Love** — classic socially conscious drama with real-life educational themes.
+10. **Predator** — a strong action/sci-fi pick to balance your drama-heavy recent list.
+
+
+
+Label:Blue Collar Comedy Tour: The Movie
+Output: 1. High Crimes — closest match to *Double Jeopardy* (Ashley Judd, crime thriller).
+2. The Game — psychological thriller similar to *The Forgotten*.
+3. The Score — mainstream heist/crime thriller.
+4. Jackie Brown — crime thriller with broad appeal.
+5. S.W.A.T. — action/crime thriller.
+6. Shark Tale — animated family comedy similar to *Cars*.
+7. Spy Kids 2: Island of Lost Dreams — family adventure/fantasy.
+8. Mars Attacks! — sci-fi comedy matching the broader genre mix.
+9. Casino Royale — popular action thriller.
+10. 100 Girls — teen comedy/romance similar to *She’s All That*.
+
+
+
+Label:Papillon
+Output: 1. **Spider-Man**
+2. **Poltergeist**
+3. **While You Were Sleeping**
+4. **The Right Stuff**
+5. **Papillon**
+6. **Click**
+7. **Phenomenon**
+8. **Multiplicity**
+9. **Star Trek V: The Final Frontier**
+10. **City Lights**
+
+
+
+Label:Trekkies
+Output: Based on your mix of crime thrillers, mainstream comedies, war dramas, and occasional sci-fi/family films, I’d recommend:
+
+1. **Léon** — a stylish crime/revenge thriller that fits your interest in *Payback*, *Bringing Out the Dead*, and *American Psycho*.
+2. **The Big Sleep** — classic noir mystery, matching your older crime/thriller picks like *The Taking of Pelham One Two Three* and *The Thomas Crown Affair*.
+3. **Bonnie and Clyde** — a landmark crime drama with the same darker American-crime streak as *Summer of Sam* and *American Psycho*.
+4. **The Deer Hunter** — intense war drama that aligns with *MASH*, *Von Ryan’s Express*, and *Salvador*.
+5. **Get Over It** — a teen comedy with Kirsten Dunst, fitting your enjoyment of *Bring It On*, *Loser*, and *Romy and Michele’s High School Reunion*.
+6. **Candyman** — a well-regarded horror film matching *Stir of Echoes*, *House on Haunted Hill*, and *Stigmata*.
+7. **From Here to Eternity** — classic war/romance drama for your *MASH* and *Von Ryan’s Express* side.
+8. **The 13th Warrior** — action-adventure with the same genre energy as *Planet of the Apes*, *Aliens*, and *Independence Day*.
+9. **An American Tail** — animated family film that pairs naturally with *The Prince of Egypt*.
+10. **Trekkies** — a fun documentary option if you want a real-life fan-culture palate cleanser after your sci-fi titles.
+
+
+
+Label:Independence Day
+Output: 1. Independence Day — 90s sci-fi/action blockbuster that fits your Star Wars, Men in Black, Mars Attacks!, and Armageddon tastes.
+2. Mad Max Beyond Thunderdome — post-apocalyptic action/adventure similar to Terminator, Total Recall, and RoboCop.
+3. The Ghost and the Darkness — 90s adventure/thriller with a true-story hook and Predator/Jurassic Park-style tension.
+4. Body of Lies — modern spy thriller from Ridley Scott, matching your Bourne, Ronin, and Gladiator interests.
+5. Ransom — 90s crime thriller from Ron Howard, who also directed Apollo 13 and A Beautiful Mind.
+6. Spartacus — classic historical epic by Kubrick, fitting Gladiator, Braveheart, and A Clockwork Orange.
+7. Carrie — classic horror from the era of The Exorcist, The Shining, and Scream.
+8. Silent Movie — Mel Brooks comedy, a good match for Robin Hood: Men in Tights, Naked Gun, and Monty Python.
+9. Miyamoto Musashi — samurai classic that pairs well with Seven Samurai and your interest in acclaimed foreign films.
+10. A League of Ordinary Gentlemen — real-life documentary with a bowling connection that should appeal given Bowling for Columbine and The Big Lebowski.
+
+
+
+Label:WALL·E
+Output: 1. Chicken Run
+2. Romy and Michele's High School Reunion
+3. WALL·E
+4. Unforgiven
+5. Le scaphandre et le papillon
+6. Babe
+7. Le dîner de cons
+8. Planet of the Apes
+9. Under Siege
+10. Nine to Five
+
+
+
+Label:Letters from Iwo Jima
+Output: Given your mix of European art cinema, historical/political drama, classic Hollywood, indie family stories, and documentaries, I’d recommend these 10 from the candidate set, roughly in order:
+
+1. **Mephisto** — Fits your interest in European historical drama and moral compromise under Nazism.
+2. **Der blaue Engel** — A classic of German cinema and a strong match for your art-house/classic viewing.
+3. **Letters from Iwo Jima** — Historical war drama aligned with *Gallipoli*, *La battaglia di Algeri*, and *The Good Shepherd*.
+4. **To Have and Have Not** — Classic Hollywood with Bogart/Bacall, fitting your older classics and literary adaptations.
+5. **The Daytrippers** — Indie family comedy-drama in the vein of *The Squid and the Whale* and *Little Miss Sunshine*.
+6. **O Brother, Where Art Thou?** — A Coen brothers pick that connects with your liking of *Blood Simple.*
+7. **Cradle Will Rock** — Political/historical ensemble drama that suits your interest in real-world and period stories.
+8. **Vitus** — European coming-of-age drama, a good match for *Mitt liv som hund* and your international film taste.
+9. **Carmen Miranda: Bananas Is My Business** — A documentary recommendation, given your interest in real-life/non-fiction stories.
+10. **Die Geschichte vom weinenden Kamel** — A foreign docudrama/non-fiction hybrid that fits both your international and documentary interests.
+
+If you want a single next watch, I’d start with **Mephisto**.
+
+
+
+Label:Indiana Jones and the Last Crusade
+Output: 1. **Paths of Glory** — classic, morally serious war drama; fits your interest in *Lawrence of Arabia*, *MASH*, and *12 Angry Men*.
+2. **The Big Sleep** — classic film noir/mystery; aligns with *Midnight in the Garden of Good and Evil* and *12 Angry Men*.
+3. **Le samouraï** — stylish French crime noir; a natural match for your crime/mystery streak.
+4. **Les quatre cents coups** — acclaimed classic French drama; broadens the arthouse/classic side of your list.
+5. **Ladri di biciclette** — landmark Italian neorealist drama; fits your taste for classic, humanistic cinema.
+6. **Babel** — multi-story ensemble drama; similar in ambition to *Magnolia* and *Boogie Nights*.
+7. **The Great Mouse Detective** — Disney animated mystery; follows naturally from *Sleeping Beauty* and *Bambi*.
+8. **Night of the Living Dead** — influential classic horror; connects with *Carrie* and *The Green Mile*.
+9. **War Photographer** — real-life documentary about conflict photography; fits the historical/war interest suggested by *Lawrence of Arabia* and *MASH*.
+10. **The Bishop's Wife** — classic fantasy/romance with a warm, supernatural touch; echoes the gentler classic side of *A Little Princess* and *The Green Mile*.
+
+
+
+Label:Shallow Grave
+Output: Based on your interest in psychological thrillers, crime/neo-noir, dark drama, offbeat sci-fi, and true-life stories, here are 10 strong candidates:
+
+1. **The Sixth Sense** — psychological ghost story with a twist, fitting your liking for *Memento* and *The Others*.
+2. **Punch-Drunk Love** — offbeat, character-driven romance in the vein of *Eternal Sunshine of the Spotless Mind*.
+3. **Dog Day Afternoon** — true-crime heist drama matching *Donnie Brasco* and *Ocean’s Eleven*.
+4. **Deep Cover** — undercover crime thriller similar to *Donnie Brasco* and *L.A. Confidential*.
+5. **Shallow Grave** — dark neo-noir crime film with the psychological edge of *Memento* and *Requiem for a Dream*.
+6. **The Onion Field** — true-crime police drama in the territory of *Mississippi Burning* and *Sleepers*.
+7. **Batman Begins** — darker action/ensemble film that should appeal to your taste for *The Crow*.
+8. **Wo hu cang long / Crouching Tiger, Hidden Dragon** — acclaimed action-fantasy drama with strong storytelling and visual scope.
+9. **The Man Who Fell to Earth** — atmospheric sci-fi drama fitting your interest in *The Abyss*, *Alien*, and *Eternal Sunshine*.
+10. **Message to Love: The Isle of Wight Festival** — a real-life music documentary/concert film, connecting to your enjoyment of *The Blues Brothers* and true-life stories.
+
+
+
+Label:Amadeus
+Output: Based on your mix of music/arts dramas, international/French films, adventure, and stylish crime/ensemble movies, I’d recommend:
+
+1. **Amadeus** — period music drama with strong artistic themes.
+2. **Bella Martha** — European food/romance comedy-drama.
+3. **Un indien dans la ville** — French comedy/adventure.
+4. **Fitzcarraldo** — ambitious international adventure/opera drama.
+5. **Nora inu** — classic Japanese crime drama.
+6. **Le boucher** — French psychological thriller.
+7. **Scener ur ett äktenskap** — classic European relationship drama.
+8. **Ruang rak noi nid mahasan** — international art-house romance/crime.
+9. **Earth** — nature documentary; fits the ocean/nature interest from *Le grand bleu*.
+10. **Marjoe** — real-life documentary with performance/folk-culture resonance.
+
+
+
+Label:X2
+Output: 1. X2 — action/sci-fi sequel energy closest to *The Matrix Reloaded* and *Terminator 2*.  
+2. The Last Starfighter — accessible sci-fi adventure with broad appeal.  
+3. Kuffs — action-comedy bridging *Bulletproof Monk* and *Anger Management*.  
+4. Nochnoy dozor (Night Watch) — stylish fantasy/action in a *Matrix*-adjacent mode.  
+5. Road House — straightforward action with a strong cult following.  
+6. Spy Kids 3-D: Game Over — 2003 action/adventure/comedy with family-friendly sci-fi.  
+7. Flight of the Navigator — lighter sci-fi adventure if you want something more family-oriented.  
+8. Mrs. Doubtfire — mainstream comedy consistent with your comedy picks.  
+9. Someone Like You... — romantic comedy similar in tone to *A Guy Thing*.  
+10. The Thin Blue Line — documentary recommendation if you want a real-life true-crime story.
+
+
+
+Label:The Truth About Cats & Dogs
+Output: 1. **Toy Story** — family-friendly animation/fantasy, matching *Beauty and the Beast* and *Jumanji*.
+2. **What Dreams May Come** — dramatic fantasy/romance with Robin Williams, connecting to *Jumanji* and your drama/romance interests.
+3. **American Me** — 1990s crime drama, fitting *Goodfellas* and *Natural Born Killers*.
+4. **The Truth About Cats & Dogs** — 1990s romantic comedy, similar to *When Harry Met Sally...* and *Dave*.
+5. **The Hand That Rocks the Cradle** — mainstream 1990s thriller, akin to *The Firm*.
+6. **Kindergarten Cop** — popular early-’90s action-comedy, matching your mainstream comedy/action taste.
+7. **Fantasia/2000** — animated family/fantasy/musical, following *Beauty and the Beast*.
+8. **The Baxter** — romantic comedy with a slightly offbeat tone, suitable if you liked *When Harry Met Sally...*.
+9. **Sunshine Cleaning** — darkish comedy-drama, comparable to *American Beauty* and *Jerry Maguire*.
+10. **Inside Deep Throat** — documentary hedge for real-life/non-fiction interest, given *Goodfellas*’ true-story appeal.
+
+
+
+Label:Death Proof
+Output: Based on your mix of broad comedies, sci-fi/action, fantasy, and light horror, I’d recommend:
+
+1. Time Bandits  
+2. The Birdcage  
+3. Starship Troopers 3: Marauder  
+4. Resident Evil  
+5. Excess Baggage  
+6. Sex and Death 101  
+7. Kataude mashin gâru  
+8. The Lawnmower Man  
+9. Kinky Boots  
+10. Raising Helen
+
+
+
+Label:The Scorpion King
+Output: 1. Nurse Betty  
+2. The Dogs of War  
+3. Money Train  
+4. Banlieue 13  
+5. La ley de Herodes  
+6. Redemption: The Stan Tookie Williams Story  
+7. North Country  
+8. Eternal Sunshine of the Spotless Mind  
+9. The Virgin Suicides  
+10. Shine
+
+
+
+Label:Hellboy
+Output: 1. **Hellboy** — direct franchise/character match to *Hellboy II*.
+2. **The Computer Wore Tennis Shoes** — light sci-fi comedy similar in spirit to *Back to the Future Part III*.
+3. **Lilo & Stitch** — sci-fi/adventure/comedy blend matching your mix.
+4. **High Plains Drifter** — western pick for the *Back to the Future Part III* slot.
+5. **3:10 to Yuma** — western/action follow-up.
+6. **The Jungle Book** — adventure/fantasy with broad appeal.
+7. **Nightbreed** — dark fantasy/action/horror, close to the *Hellboy* vibe.
+8. **Dracula 2000** — action/fantasy/horror crossover.
+9. **Happy Gilmore** — broad comedy connected to your *Cheech & Chong* comedy interest.
+10. **Johnny Dangerously** — cult/silly comedy in the same broad lane as *Cheech & Chong*.
+
+
+
+Label:The Addams Family
+Output: 1. Valiant  
+2. The Chronicles of Narnia: Prince Caspian  
+3. The Addams Family  
+4. Cheung Gong 7 hou  
+5. Sinbad and the Eye of the Tiger  
+6. Envy  
+7. Eternal Sunshine of the Spotless Mind  
+8. Oliver Twist  
+9. The Frog Prince  
+10. Star Trek
+
+
+
+Label:Not Another Teen Movie
+Output: 1. **My Own Private Idaho** — dreamy, queer indie drama that fits the cult/arthouse and LGBTQ themes in your history.
+2. **When Night Is Falling** — a lesbian romance/drama likely to appeal if you liked **Big Eden**.
+3. **Broadway Damage** — gay indie romantic comedy-drama in the same intimate, character-driven vein as **Big Eden**.
+4. **Le sang d’un poète** — surrealist classic for the dreamlike, ambiguous style of **Mulholland Dr.** and **Donnie Darko**.
+5. **Morte a Venezia** — arthouse psychological drama with queer subtext and a haunting tone.
+6. **Preaching to the Perverted** — British indie about sexual subculture and censorship, with offbeat LGBTQ-adjacent appeal.
+7. **Renaissance** — dark animated sci-fi noir that connects with **Donnie Darko** and **The One**.
+8. **The Incredible Shrinking Man** — existential classic sci-fi with psychological undertones.
+9. **Enemy of the State** — paranoid action-thriller that should appeal to your interest in **The One** and **Donnie Darko**.
+10. **The History Boys** — witty British comedy-drama with gay themes and strong character writing.
+
+
+
+Label:The Lion King
+Output: 1. Roman Holiday
+2. The Lion King
+3. Into the Woods
+4. Notorious
+5. Doctor Dolittle
+6. Wild Man Blues
+7. Darby O'Gill and the Little People
+8. Babes in Toyland
+9. Summer Holiday
+10. The SpongeBob SquarePants Movie
+
+
+
+Label:Beetle Juice
+Output: Based on your interest in musicals, music/dance films, and classic family-friendly titles, I recommend:
+
+1. South Pacific — classic musical romance.
+2. Grease — musical with dance and nostalgia.
+3. Pennies from Heaven — music-driven musical drama.
+4. 24 Hour Party People — music biopic/comedy.
+5. Oliver Twist — Dickens adaptation, similar to Oliver!
+6. Treasure Island — classic Disney family adventure.
+7. The Apple Dumpling Gang Rides Again — family-friendly Disney comedy.
+8. Random Harvest — classic romantic drama.
+9. The Ladykillers — classic comedy.
+10. For All Mankind — documentary/real-life space history.
+
+
+
+Label:Epic Movie
+Output: Given your taste for surreal/art-house cinema, playful speculative storytelling, and visually stylized historical drama, I’d recommend:
+
+1. **La double vie de Véronique** — European art cinema with dual-identity and dreamlike themes akin to Buñuel.  
+2. **Innerspace** — a direct Joe Dante connection to *Twilight Zone: The Movie* and a playful sci-fi adventure.  
+3. **The Fall** — visually imaginative fantasy spectacle with strong cinematic style.  
+4. **Alphaville** — French art-house sci-fi/noir blend with a surreal edge.  
+5. **Miyamoto Musashi** — Japanese historical/samurai epic for the *Curse of the Golden Flower* side of your taste.  
+6. **Laura** — stylish classic mystery/noir with strong cinematic reputation.  
+7. **La lengua de las mariposas** — acclaimed Spanish-language period drama with emotional depth.  
+8. **Long Day’s Journey Into Night** — canonical, performance-driven classic drama.  
+9. **The Mummy** — accessible historical-fantasy adventure bridging *Twilight Zone* and *Curse of the Golden Flower*.  
+10. **Singin’ in the Rain** — a canonical classic with strong visual craft and broad appeal.
+
+
+
+Label:Edward Scissorhands
+Output: Based on your fantasy, animation, adventure, and imaginative/surreal film history, here are 10 recommendations from the candidate set:
+
+1. Edward Scissorhands
+2. Byôsoku 5 senchimêtoru
+3. Dreams
+4. The Little Vampire
+5. Ôritsu uchûgun Oneamisu no tsubasa
+6. Contact
+7. The Big Empty
+8. War of the Worlds
+9. Dracula
+10. Lassie
+
+
+
+Label:Dude, Where's My Car?
+Output: 1. The Day After Tomorrow  
+2. The Illusionist  
+3. Dude, Where's My Car?  
+4. The Road to El Dorado  
+5. Krull  
+6. Napoleon Dynamite  
+7. Mad Max Beyond Thunderdome  
+8. Once Upon a Time in Mexico  
+9. Blades of Glory  
+10. What Happens in Vegas
+
+
+
+Label:In Harm's Way
+Output: 1. Mayor of the Sunset Strip  
+2. Humoresque  
+3. On the Town  
+4. An American Werewolf in Paris  
+5. Ghoulies II  
+6. The Ghost Breakers  
+7. The Purple Rose of Cairo  
+8. Barbarosa  
+9. The Assassination of Richard Nixon  
+10. Lumumba
+
+
+
+Label:The Others
+Output: Based on your mix of mainstream thrillers, true-story dramas, action, horror, and romantic comedies—plus the hint to consider documentaries when real-life stories are of interest—here are 10 candidates ranked for likely fit:
+
+1. **Gone Baby Gone** — A gripping crime/mystery thriller that fits your interest in tense, mainstream dramas like *The Village* and *Saw*.
+2. **The Others** — Atmospheric supernatural suspense with a strong mystery hook, similar in mood to *The Village* and *Dracula*.
+3. **Mississippi Burning** — A serious historical crime drama that aligns with true-story/real-world films like *Men of Honor* and *Black Hawk Down*.
+4. **Syriana** — A grounded geopolitical thriller for fans of serious, real-world tension.
+5. **Ghost Busters** — A widely loved comedy-fantasy with mainstream appeal, fitting your lighter blockbuster/action side.
+6. **Austin Powers: The Spy Who Shagged Me** — A broad, playful comedy that pairs well with your romantic-comedy and crowd-pleaser choices.
+7. **Mona Lisa Smile** — An accessible period drama with romance and character focus, fitting *Bridget Jones’s Diary* and *Pay It Forward*.
+8. **Beautiful Girls** — A warm ensemble dramedy/romance with 1990s/2000s indie-mainstream appeal.
+9. **Murderball** — An energetic, accessible documentary about real people and competition; a good fit if you enjoy true-life underdog stories.
+10. **Mad Hot Ballroom** — A feel-good real-life documentary with warmth and humor, balancing your more intense drama/thriller picks.
+
+
+
+Label:Sunshine
+Output: 1. **Star Wars: Episode I – The Phantom Menace** — closest match for the sci-fi/fantasy blockbuster spectacle of *Pirates of the Caribbean*.
+2. **Ying xiong (Hero)** — epic historical action and visual spectacle, bridging *Gangs of New York* and *Pirates*.
+3. **Sunshine** — serious, high-concept sci-fi like *Soylent Green*.
+4. **Elizabeth** — historical political drama with the scale and period setting of *Gangs of New York*.
+5. **Layer Cake** — stylish crime thriller with the criminal-underworld edge of *Gangs of New York*.
+6. **Alien³** — darker sci-fi franchise entry with tension and spectacle.
+7. **Quiz Show** — historical drama with a thoughtful, real-world-feeling story.
+8. **Miracle at St. Anna** — historical war drama with large-scale stakes.
+9. **Stalker** — cerebral sci-fi for the *Soylent Green* side of your taste.
+10. **No Man’s Land** — tense war drama with historical and moral conflict.
+
+
+
+Label:Hostage
+Output: 1. Hands on a Hard Body: The Documentary  
+2. The Grateful Dead  
+3. Les diaboliques  
+4. Defence of the Realm  
+5. Rising Sun  
+6. Hostage  
+7. Juno  
+8. She's the Man  
+9. Mixed Nuts  
+10. Prime
+
+
+
+Label:Nacho Libre
+Output: 1. The Flight of Dragons
+2. Care Bears Movie II: A New Generation
+3. The Running Man
+4. The Jacket
+5. The Beast Within
+6. Casino Royale
+7. The Departed
+8. Nacho Libre
+9. Being John Malkovich
+10. Pumping Iron
+
+
+
+Label:What Lies Beneath
+Output: 1. Mean Streets  
+2. The Last Boy Scout  
+3. Vanilla Sky  
+4. Starship Troopers 3: Marauder  
+5. Galaxy Quest  
+6. Star Wars: Episode II - Attack of the Clones  
+7. Planet of the Apes  
+8. Windtalkers  
+9. The Big White  
+10. Enemy at the Gates
+
+
+
+Label:Hannibal
+Output: 1. **Wings of Courage** — real-life aviation/docudrama that closely matches the historical-adventure tone of *The Right Stuff*.  
+2. **FernGully: The Last Rainforest** — animated family fantasy, strongly aligned with your Disney animation streak.  
+3. **A Simple Wish** — light family fantasy/comedy matching the whimsical films in your history.  
+4. **The Keep** — shares *The Right Stuff* actor Scott Glenn and adds fantasy/thriller elements.  
+5. **Cleaner** — crime thriller sharing Ed Harris with *The Right Stuff*.  
+6. **Cry Freedom** — serious historical drama based on real events, matching the non-fiction/real-life hint.  
+7. **The Man in the Gray Flannel Suit** — classic post-war drama close in era and tone to *The Manchurian Candidate*.  
+8. **Elvis** — music biopic/real-life drama that fits your musical and historical interests.  
+9. **The Man Who Would Be King** — classic historical adventure with a similar ambitious scope to *The Right Stuff*.  
+10. **Siegfried & Roy: The Magic Box** — real-life documentary with fantasy/magic appeal, fitting the documentary hint.
+
+
+
+Label:Oh, God! You Devil
+Output: Based on your mix of offbeat indie comedies, ensemble character films, and light fantasy comedy, here are 10 recommendations from the candidate set:
+
+1. **Oh, God! You Devil** — Direct continuation of the *Oh, God!* series and the most natural next watch after *Book II*.
+2. **The Secret of Roan Inish** — Another John Sayles film, connecting directly to *Return of the Secaucus Seven*.
+3. **Out of Sight** — A 1998 crime comedy sharing *Safe Men*’s Steve Zahn and a stylish ensemble tone.
+4. **Eating Raoul** — Cult 1980s dark comedy with the same quirky, offbeat appeal.
+5. **Withnail & I** — Beloved cult comedy-drama with strong characters and dry humor.
+6. **Tampopo** — Eccentric, playful ensemble comedy with a cult-foodie sensibility.
+7. **Pootie Tang** — Absurd cult comedy if you enjoy unusual, idiosyncratic humor.
+8. **Outside Providence** — 1990s indie coming-of-age comedy/drama with a similar low-key feel.
+9. **Eulogy** — Dark ensemble comedy with a large, quirky cast.
+10. **Sudden Manhattan** — Obscure 1990s New York indie comedy that fits the *Safe Men* / *Secaucus Seven* orbit.
+
+
+
+Label:Hitch
+Output: Based on your mix of sci-fi/noir, action, foreign films, and offbeat rom-coms, here are 10 recommendations from the candidate set:
+
+1. **Hitch** — a mainstream rom-com that fits well with *A Lot Like Love*.
+2. **The Truman Show** — high-concept sci-fi/drama with broad appeal, matching your *Blade Runner* / *Star Wars* side.
+3. **La Femme Nikita** — French action thriller, connecting your foreign-film and action interests.
+4. **The Hot Spot** — neo-noir crime/romance, similar in mood to *Blade Runner* and *Sin City*.
+5. **Spider-Man** — accessible superhero action, fitting your blockbuster and *Kung Fu* / *Star Wars* tastes.
+6. **Traffic** — tense crime drama with a strong ensemble, matching *Hostage* and *Sin City*.
+7. **A Bronx Tale** — crime drama with coming-of-age elements, fitting your noir/crime streak.
+8. **Sweet Home Alabama** — light romantic comedy, another good match for *A Lot Like Love*.
+9. **Eagle vs Shark** — quirky indie romance/comedy, close in spirit to *Amélie* and *D.E.B.S.*
+10. **Les parapluies de Cherbourg** — French romantic musical, appealing if you liked the French, stylized romance of *Amélie*.
+
+
+
+Label:Night at the Museum
+Output: 1. The Rape of Europa (2007) — historical documentary, aligns with your interest in real-life/historical and war-related stories.  
+2. Finding Neverland (2004) — drama/fantasy; connects to The Holiday via Kate Winslet and Stranger Than Fiction via Dustin Hoffman.  
+3. Cat on a Hot Tin Roof (1958) — classic drama/romance, fitting your interest in serious classics and relationship-driven stories.  
+4. Splash (1984) — romantic comedy/fantasy, similar in tone to Pretty Woman and The Holiday.  
+5. The Women (1939) — classic comedy-drama about women and relationships.  
+6. Somebody Up There Likes Me (1956) — classic boxing drama, matching your interest in older serious dramas like On the Waterfront.  
+7. Central do Brasil (1998) — acclaimed international drama with strong human/real-life resonance.  
+8. Il buono, il brutto, il cattivo. (1966) — classic action/adventure western with high canonical appeal.  
+9. 2001: A Space Odyssey (1968) — landmark classic sci-fi/adventure film.  
+10. Night at the Museum (2006) — popular 2006 comedy/fantasy/action release, fitting your recent-release viewing cluster.
+
+
+
+Label:Scorched
+Output: 1. Arguing the World  
+2. Léolo  
+3. Fever Pitch  
+4. Clockwise  
+5. Mononoke-hime  
+6. Polish Wedding  
+7. La gloire de mon père  
+8. Dragnet  
+9. Double Indemnity  
+10. An Innocent Man
+
+
+
+Label:Night Moves
+Output: Here are 10 recommendations from your candidate set, based on the genres, eras, music/documentary themes, and adventure-fantasy elements in your recent viewing:
+
+1. **AVP: Alien vs. Predator** — action/adventure/horror/fantasy overlap with *Van Helsing* and *The Brothers Grimm*.
+2. **Elektra** — 2000s action/fantasy/adventure, similar to *Van Helsing*.
+3. **Muppet Treasure Island** — adventure/family/musical blend that connects *Charlie and the Chocolate Factory* and *Hair*.
+4. **The Living Daylights** — action/adventure title likely to appeal after *Master and Commander* and *Van Helsing*.
+5. **Runaway Train** — tense action/drama/thriller with adventure elements.
+6. **Love’s Labour’s Lost** — musical/comedy/romance match for *Hair*.
+7. **Monterey Pop** — music documentary tied to the 1960s counterculture/music interest suggested by *Hair* and *Last Days*.
+8. **The Great Rock ’n’ Roll Swindle** — music/counterculture mockumentary, fitting your music-related viewing.
+9. **Auto Focus** — real-life/biographical drama, aligning with the real-life-inspired *Last Days* and the documentary hint.
+10. **DOA: Dead or Alive** — lightweight action/adventure similar in spirit to *Van Helsing*.
+
+
+
+Label:Who Framed Roger Rabbit
+Output: Here are 10 recommendations from the candidate set, ranked by fit with your watched history:
+
+1. **Who Framed Roger Rabbit** — blends 80s/90s adventure, animation, comedy, and blockbuster energy.
+2. **Batman Begins** — strong match for your action/sci-fi/blockbuster streak.
+3. **La cité des enfants perdus** — dark sci-fi/fantasy in the vein of *Brazil*, *Alien*, and *Twelve Monkeys*.
+4. **The Man Who Knew Too Much** — Hitchcock thriller aligned with *North by Northwest*, *Psycho*, and *The Birds*.
+5. **Braindead** — horror-comedy that fits your horror viewings and *The Rocky Horror Picture Show*.
+6. **Adventures in Babysitting** — 80s adventure-comedy with a family-friendly tone.
+7. **Space Jam** — family animation/comedy matching *Toy Story*, *A Bug’s Life*, and *A Goofy Movie*.
+8. **Our Man in Havana** — classic spy thriller with humor, fitting your spy/action and classic-film interests.
+9. **A Perfect World** — 90s crime drama similar in tone to *The Fugitive* and *Sling Blade*.
+10. **Miracle on 34th Street** — holiday family classic that pairs well with *A Christmas Story* and *Santa Claus*.
+
+
+
+Label:Matango
+Output: 1. The Aviator  
+2. Rudy  
+3. The Station Agent  
+4. Dirty Rotten Scoundrels  
+5. The General’s Daughter  
+6. Hard to Kill  
+7. Jennifer Eight  
+8. La Bamba  
+9. The Prize Winner of Defiance, Ohio  
+10. Mad Hot Ballroom
+
+
+
+Label:O Brother, Where Art Thou?
+Output: 1. O Brother, Where Art Thou?
+2. Miracle
+3. Apollo 13
+4. Never Been Kissed
+5. Mamma Mia!
+6. The Black Cauldron
+7. The Golden Voyage of Sinbad
+8. Blackbeard's Ghost
+9. Crocodile Dundee in Los Angeles
+10. White Oleander
+
+
+
+Label:Wristcutters: A Love Story
+Output: 1. Seance on a Wet Afternoon
+2. Don't Look Now
+3. The Ghost and the Darkness
+4. Empire of the Sun
+5. Eye for an Eye
+6. A Perfect Getaway
+7. Runaway Jury
+8. Speed
+9. Undisputed
+10. House of Games
+
+
+
+Label:Meet the Parents
+Output: 1. **Meet the Parents** — continues the strong “M” title pattern and fits the mainstream comedy tone of several watched films.
+2. **The Great Train Robbery** — period crime/adventure and features Sean Connery, who appeared in two of your watched movies.
+3. **Muertos de risa** — an “M”-title crime comedy that fits the darker comedic thread of *The Mexican*.
+4. **The Fiendish Plot of Dr. Fu Manchu** — shares the “Man” title motif and a comedic crime/adventure feel.
+5. **Mrs. Winterbourne** — another “M”-title comedy/drama option.
+6. **Meet Dave** — an “M”-title sci-fi comedy, connecting your interest in *The Matrix* and lighter comedy.
+7. **Nothing to Lose** — crime/comedy/adventure blend similar to *The Mexican*.
+8. **Johnny English** — spy comedy/spoof in the vein of *The Man Who Knew Too Little*.
+9. **Brazil** — dystopian sci-fi/dark comedy/thriller that should appeal to *The Matrix* and darker comedy interests.
+10. **Cocaine Cowboys** — true-crime documentary for the crime/real-life historical thread in your viewing history.
+
+
+
+Label:Goldfinger
+Output: 1. Cars — animated family/adventure comedy, matching Shrek and E.T.
+2. The Addams Family — dark comedy/fantasy, fitting Shrek and Fletch.
+3. Anastasia — animated adventure/musical, similar to Shrek and The Commitments.
+4. The Three Musketeers — action-adventure comedy, matching Back to the Future and Shrek.
+5. Mousehunt — family comedy, close to Fletch and E.T.
+6. Spy Game — action thriller with Brad Pitt, connecting to Interview with the Vampire.
+7. Dr. Strangelove — satirical comedy/history, fitting History of the World: Part I.
+8. Goldfinger — classic spy action-adventure, similar to Terminator 2 and Catch Me If You Can.
+9. Mighty Joe Young — family adventure/fantasy, matching E.T. and Cocoon.
+10. August Rush — music-driven drama, similar to The Commitments.
+
+
+
+Label:24 Hour Party People
+Output: Here are 10 recommendations from the candidate set, ranked by fit with your mix of stylish noir/comedy, whimsical romance, animation, fantasy, and classic mystery:
+
+1. **Eternal Sunshine of the Spotless Mind** — inventive, bittersweet romance with surreal and dark-comic elements; a strong match for *Amélie* and *The Man Who Wasn't There*.
+2. **The Life Aquatic with Steve Zissou** — quirky, stylized comedy-adventure with deadpan humor; fits your Coen/Amélie sensibility.
+3. **The Illusionist** — atmospheric period mystery-romance; closest to *Rebecca*.
+4. **Tootsie** — sharp, classic comedy about identity and performance; a good follow-up to *Dirty Rotten Scoundrels*.
+5. **Pinocchio** — beloved classic animation/fantasy; matches the family-friendly imagination of *Monsters, Inc.*
+6. **Bend It Like Beckham** — warm, accessible British comedy-drama with romance and humor; fits your lighter, crowd-pleasing side.
+7. **Pride & Prejudice** — literary period romance; matches the romantic and classic-Hollywood qualities of *Rebecca*.
+8. **24 Hour Party People** — offbeat, stylish music-industry comedy-drama; suits the quirkier end of your taste.
+9. **Caro diario** — European art-film charm, episodic travel, and whimsy; close in spirit to *Amélie*.
+10. **Dracula** — gothic classic with atmosphere and fantasy/horror elements; pairs well with *Rebecca* and your interest in imaginative genre films.
+
+
+
+Label:Fatal Attraction
+Output: Based on your recent thrillers and your broader interest in crime, action, sci-fi, and franchise films, here are 10 candidates I’d recommend:
+
+1. **Fatal Attraction** — Another Michael Douglas psychological thriller, closest to *Falling Down* and *A Perfect Murder*.
+2. **Hoodlum** — Crime drama with Laurence Fishburne, connecting directly to *Boyz n the Hood*.
+3. **Crank** — High-energy action in the same broad lane as *Rambo* and *Rocky*.
+4. **The 6th Day** — Sci-fi action that fits your *Innerspace* / *Superman* / action interests.
+5. **Outland** — Gritty 1980s sci-fi thriller.
+6. **Playing God** — Crime thriller with a dark, tense tone.
+7. **Traitor** — Espionage/crime thriller with suspense similar to *A Perfect Murder*.
+8. **Get Rich or Die Tryin’** — Urban crime drama closest to *Boyz n the Hood*.
+9. **Ordinary Decent Criminal** — Crime caper/thriller.
+10. **The Whistle Blower** — Conspiracy thriller for your recent thriller streak.
+
+
+
+Label:The Lord of the Rings: The Return of the King
+Output: 1. **The Lord of the Rings: The Return of the King** — Direct sequel and the most natural next watch after *The Two Towers*.
+2. **Cowboy Bebop: Tengoku no tobira** — Anime action/sci-fi that bridges your interest in *Toy Story* and Asian action cinema.
+3. **The Princess Bride** — Fantasy adventure with humor and family appeal, fitting alongside *LOTR* and *Toy Story*.
+4. **Brick** — Stylish neo-noir crime mystery for your *Heat* side.
+5. **Man on Fire** — Intense revenge/action thriller with a gritty tone.
+6. **Bullitt** — Classic crime/action film with one of cinema’s iconic chases.
+7. **Dead Man’s Shoes** — Dark revenge thriller that pairs well with *Audition* and *Heat*.
+8. **King of the Ants** — Gritty crime/horror thriller for darker genre tastes.
+9. **Enemy Mine** — Sci-fi adventure with genre/fantasy appeal.
+10. **A Perfect Murder** — Crime thriller that fits the suspenseful *Heat* lane.
+
+
+
+Label:The Ladykillers
+Output: Based on your mix of Bergman-style existential art cinema, noir/sci-fi mood, and humanist indie drama, I’d rank these candidates as:
+
+1. **Dancer in the Dark** — Bleak European art cinema with intense emotional and moral stakes; closest to the Bergman side of your taste.
+2. **Mon oncle d'Amérique** — Intellectual, psychologically philosophical European arthouse.
+3. **I pugni in tasca (Fists in the Pocket)** — Dark, existential family drama with a strong art-house edge.
+4. **Brick** — Stylized indie neo-noir that bridges *Blade Runner*’s noir atmosphere with indie film sensibilities.
+5. **25th Hour** — Character-driven, moral, and existential urban drama.
+6. **Tender Mercies** — Quiet, humane character study in the vein of *Little Miss Sunshine*’s restrained emotional realism.
+7. **Janghwa, Hongryeon (A Tale of Two Sisters)** — Psychological family drama/horror with an art-house mood.
+8. **The Million Dollar Hotel** — Existential, noir-tinged ensemble piece with a distinctive visual and emotional atmosphere.
+9. **Reprise** — European indie drama about youth, ambition, and uncertainty; fits the arthouse/indie overlap.
+10. **Wisconsin Death Trip** — Experimental documentary with a bleak, historical, existential mood that complements your Bergman interest.
+
+
+
+Label:Made in Heaven
+Output: 1. Canadian Bacon
+2. Dodgeball: A True Underdog Story
+3. The Village
+4. The Sentinel
+5. Gangs of New York
+6. Notting Hill
+7. Gattaca
+8. Made in Heaven
+9. Kiss Kiss Bang Bang
+10. Scream
+
+
+
+Label:Much Ado About Nothing
+Output: 1. Streets of Fire (1984)
+2. How to Get the Man’s Foot Outta Your Ass / Baadasssss! (2003)
+3. The Toxic Avenger Part III: The Last Temptation of Toxie (1989)
+4. Electric Dreams (1984)
+5. Wilder Napalm (1993)
+6. House Party (1990)
+7. The Preacher’s Wife (1996)
+8. Man on the Moon (1999)
+9. Ghosts of Mars (2001)
+10. Cocoon: The Return (1988)
+
+
+
+Label:Sophie's Choice
+Output: Based on your preference for classic Hollywood, legal/political dramas, war films, and acclaimed international cinema, I’d recommend:
+
+1. **Our Man in Havana** — Cold War spy thriller/comedy in the vein of *North by Northwest* and *The Manchurian Candidate*.
+2. **Murder on the Orient Express** — Classic ensemble mystery with a 1970s prestige-cinema feel.
+3. **Dersu Uzala** — Kurosawa’s wilderness/survival drama, close in spirit to *Jeremiah Johnson*.
+4. **Idi i smotri (Come and See)** — Acclaimed, harrowing anti-war film for fans of *The Bridge on the River Kwai* and *Lifeboat*.
+5. **Sophie’s Choice** — Serious, performance-driven drama similar to *The Verdict* and *Rain Man*.
+6. **The Last of the Mohicans** — Historical frontier/war drama with the scale of *The Bridge on the River Kwai* and *Jeremiah Johnson*.
+7. **Waterloo Bridge** — Classic 1940 romantic drama fitting the *Rebecca* / *The Philadelphia Story* era.
+8. **Le scaphandre et le papillon (The Diving Bell and the Butterfly)** — Acclaimed international biographical drama with art-house appeal like *Central do Brasil*.
+9. **Donzoko (The Lower Depths)** — Classic Kurosawa ensemble drama for your interest in *12 Angry Men* and high-classic cinema.
+10. **Apollo 13** — Tense, well-crafted real-life drama that fits your interest in serious, procedural storytelling.
+
+
+
+Label:X2
+Output: 1. **Match Point** — crime/drama/romance blend that bridges *Catch Me If You Can* and *Pride & Prejudice*.
+2. **The Phantom of the Opera** — period romance and drama, closest to *Pride & Prejudice*.
+3. **Jaws** — Spielberg-directed thriller/adventure, connecting to *Catch Me If You Can*.
+4. **Red Heat** — action-comedy with Arnold Schwarzenegger, connecting to *Jingle All the Way*.
+5. **Shine** — biographical music drama, matching the real-life/biographical element of *Catch Me If You Can*.
+6. **Moll Flanders** — period romance/drama, another *Pride & Prejudice*-style option.
+7. **Novocaine** — crime comedy, similar to the crime/comedy tone of *Catch Me If You Can*.
+8. **Robin Hood: Prince of Thieves** — mainstream romantic adventure, accessible like all three watched films.
+9. **Pirates of the Caribbean: Dead Man’s Chest** — popular adventure/fantasy with family-friendly appeal.
+10. **Wayne’s World** — light mainstream comedy, matching the comedy mood of *Jingle All the Way*.
+
+
+
+Label:Mad Hot Ballroom
+Output: Based on your mix of fantasy, drama, crime, coming-of-age, and real-life/documentary interests, here are 10 recommendations from the candidate set:
+
+1. The Lord of the Rings: The Return of the King
+2. The Sword in the Stone
+3. The Oxford Murders
+4. The Age of Innocence
+5. State of Grace
+6. SLC Punk!
+7. Withnail & I
+8. My Kid Could Paint That
+9. Mad Hot Ballroom
+10. Man of Aran
+
+
+
+Label:Dick Tracy
+Output: 1. **The Devil’s Advocate (1997)** — supernatural horror/thriller that fits your Hellraiser, The Faculty, and The Grudge streak.
+2. **Far and Away (1992)** — 90s adventure/romance with Tom Cruise, connecting directly to Born on the Fourth of July.
+3. **The One (2001)** — Jet Li sci-fi action, linking your interest in Hero with Innerspace/Back to the Future Part II.
+4. **The Last Picture Show (1971)** — classic American drama that pairs naturally with Easy Rider.
+5. **Freaks (1932)** — essential cult horror, matching your older horror picks like Dance of the Vampires and Sssssss.
+6. **Streets of Fire (1984)** — cult 80s action/music film with Willem Dafoe, connecting to Born on the Fourth of July.
+7. **Postcards from the Edge (1990)** — sharp 90s comedy-drama with Dennis Quaid, linking to Innerspace.
+8. **Lady in White (1988)** — 80s horror-mystery that combines your ghost-story and murder-mystery tastes.
+9. **Hearts of Darkness: A Filmmaker’s Apocalypse (1991)** — a strong documentary pick for a cinephile, especially given your broad film tastes.
+10. **Rollerball (1975)** — cult 70s sci-fi/action with a dystopian edge, fitting your interest in Innerspace, Back to the Future Part II, and 70s thrillers.
+
+
+
+Label:Monster
+Output: 1. **My Brother’s Keeper** — documentary; closest to the real-life/legal-investigation tone of *Waco: The Rules of Engagement*.  
+2. **Carmen Miranda: Bananas Is My Business** — documentary/biography that fits your non-fiction interest.  
+3. **Zodiac** — true-crime investigative thriller.  
+4. **The Godfather** — classic crime drama about power, loyalty, and corruption.  
+5. **Internal Affairs** — crime/action thriller with law-enforcement tension.  
+6. **16 Blocks** — action thriller with a law-enforcement premise.  
+7. **The Warriors** — action/survival thriller.  
+8. **Platoon** — serious, real-world-war drama.  
+9. **Malcolm X** — historical/biographical drama based on a real life.  
+10. **Sen to Chihiro no kamikakushi** — acclaimed fantasy, matching your interest in speculative/action-fantasy films like *I, Robot* and *Elektra*.
+
+
+
+Label:Snow Falling on Cedars
+Output: 1. Midnight in the Garden of Good and Evil (1997)
+2. The People vs. Larry Flynt (1996)
+3. My Blue Heaven (1990)
+4. The Man Who Knew Too Little (1997)
+5. Dude, Where’s My Car? (2000)
+6. European Vacation (1985)
+7. Nice Dreams (1981)
+8. Forrest Gump (1994)
+9. Dead Ringers (1988)
+10. Snow Falling on Cedars (1999)
+
+
+
+Label:Toy story
+Output: Based on your mix of dark/raunchy comedy, animated family films, and buddy action-comedy, I’d recommend:
+
+1. **The Last Boy Scout** — closest match to *Bad Boys*: buddy action-comedy with crime and attitude.
+2. **Toy Story** — animated family comedy/adventure, matching *Open Season* and *Curious George*.
+3. **The Italian Job** — action/crime caper with a lighter, entertaining tone.
+4. **Clerks II** — raunchy ensemble comedy with a darker edge like *Very Bad Things*.
+5. **Waiting...** — broad, adult-oriented workplace comedy.
+6. **Licence to Kill** — action thriller for your *Bad Boys* action/crime interest.
+7. **Fled** — action/crime chase thriller with a buddy dynamic.
+8. **Striking Distance** — action/crime thriller similar in intensity to *Bad Boys*.
+9. **Never Been Kissed** — light romantic comedy; also a Drew Barrymore connection to *Curious George*.
+10. **I Now Pronounce You Chuck & Larry** — mainstream buddy comedy for the lighter comedy side of your list.
+
+
+
+Label:Before Sunrise
+Output: 1. **Le corbeau** — classic French noir with moral ambiguity, matching your interest in crime/noir and world cinema.  
+2. **Tystnaden** — Bergman’s European art cinema fits your strong international/classic taste.  
+3. **Lolita** (1962 Kubrick version) — a canonical auteur classic with dark, provocative themes.  
+4. **Detective Story** — 1950s noir/police drama, aligned with *Ace in the Hole* and *Network*.  
+5. **Un homme et une femme** — French classic romance/drama, fitting your international classics streak.  
+6. **Before Sunrise** — dialogue-driven, character-focused indie romance/drama.  
+7. **A Hard Day’s Night** — 1960s classic with energy and cultural significance.  
+8. **El hijo de la novia** — acclaimed international family drama, similar in tone to *Les invasions barbares*.  
+9. **Depuis qu'Otar est parti...** — quietly observed international family drama.  
+10. **A Century of Cinema** — documentary/film-history pick, given your apparent interest in real-life and cinema-history stories.
+
+
+
+Label:The Usual Suspects
+Output: 1. The Usual Suspects
+2. The Sandlot
+3. Glengarry Glen Ross
+4. Body Heat
+5. Ringu
+6. Sleeping with the Enemy
+7. Superbad
+8. Jennifer Eight
+9. The Family Stone
+10. Femme Fatale
+
+
+
+Label:Crazy/Beautiful
+Output: Based on your mix of 1990s dark comedy/fantasy, sci-fi thriller, and quirky family/coming-of-age dramedy, I’d recommend these from the candidate set:
+
+1. **Cronos** (1993) — Dark fantasy/horror with a 90s indie feel; closest to the tone of *Death Becomes Her*.
+2. **Doc Hollywood** (1991) — 90s small-town comedy-drama-romance; fits the *Mermaids* side of your taste.
+3. **East Is East** (1999) — Eccentric family comedy-drama with coming-of-age elements.
+4. **Love Serenade** (1996) — Quirky 90s comedy-drama with offbeat small-town charm.
+5. **Species II** (1998) — 90s sci-fi/horror/action; overlaps with *Virtuosity* and the darker genre side.
+6. **The Deep End of the Ocean** (1999) — Family/mother-child drama with thematic ties to *Mermaids*.
+7. **Nine Months** (1995) — 90s romantic comedy that matches your lighter comedy/romance interests.
+8. **Dead Man Walking** (1995) — Serious 90s crime-drama; a strong dramatic pick from the era.
+9. **Two Girls and a Guy** (1997) — Character-driven 90s comedy-drama about relationships and identity.
+10. **Whale Rider** (2002) — Female coming-of-age/family drama; thematically similar to *Mermaids*.
+
+
+
+Label:The Conversation
+Output: 1. **Undercover Brother** — action-comedy that fits your irreverent, mainstream comedy streak.  
+2. **Saving Silverman** — broad, guy-centric comedy in the *Animal House* / *Vacation* vein.  
+3. **Small Time Crooks** — light crime comedy with easygoing mainstream appeal.  
+4. **Wrong Turn** — modern horror/thriller likely to appeal after *The Ring*.  
+5. **Gladiator** — mainstream action/adventure drama.  
+6. **The Poseidon Adventure** — old-school disaster/adventure similar in spirit to *The Long Ships*.  
+7. **Insomnia** — accessible crime thriller with a darker edge.  
+8. **Nothing But Trouble** — comedy/horror with Chevy Chase, connecting your *Vacation* and *The Ring* interests.  
+9. **The Fourth Protocol** — spy/action thriller that fits your *La Femme Nikita* side.  
+10. **Dead Ringers** — psychological horror/thriller with a genre and title hook for *The Ring* fans.
+
+
+
+Label:A Nightmare on Elm Street
+Output: Given your recent run of horror franchise sequels and cult/campy genre films, here are 10 candidates I’d recommend next:
+
+1. **Psycho III** — horror franchise sequel with cult status; closest match to your Hellraiser streak.
+2. **A Nightmare on Elm Street** — essential supernatural horror.
+3. **Horror Express** — cult horror with classic genre atmosphere.
+4. **Alien: Resurrection** — sci-fi/horror franchise sequel.
+5. **Haunted Honeymoon** — horror-comedy/camp, fitting your Troma-adjacent watch.
+6. **Stuck** — dark Stuart Gordon horror-thriller.
+7. **Highlander: Endgame** — cult franchise sequel with genre appeal.
+8. **An American Haunting** — supernatural horror.
+9. **Supergirl** — campy genre spinoff/sequel-adjacent oddity.
+10. **The Phantom Tollbooth** — cult fantasy curiosity for a change of pace.
+
+
+
+Label:Good Night, and Good Luck.
+Output: 1. **M. Butterfly** — Cronenberg psychological drama; closest match to *Spider* and your dark/identity-focused tastes.
+2. **Nosferatu: Phantom der Nacht** — art-house horror/fantasy that fits *Pan’s Labyrinth*, *Blue Velvet*, and *Mulholland Dr.*
+3. **Hard Candy** — tense psychological thriller with the unsettling edge of *Spider* and *Candy*.
+4. **Tacones lejanos** — Almodóvar melodrama, matching your interest in Spanish-language and stylish art-house cinema.
+5. **Gone Baby Gone** — crime/mystery drama in line with *Crash* and *Minority Report*.
+6. **Frozen River** — bleak indie crime drama that fits your taste for serious, character-driven films.
+7. **Chuck & Buck** — offbeat indie dark comedy, similar in spirit to *Little Miss Sunshine* and *The Big Lebowski*.
+8. **Permanent Vacation** — early Jarmusch art-film, resonating with *3-Iron* and *Spring, Summer, Fall, Winter... and Spring*.
+9. **Gabbeh** — visually poetic international art cinema for your art-house/foreign-film interest.
+10. **Good Night, and Good Luck.** — acclaimed historical drama for a change of pace while staying in your quality-drama lane.
+
+
+
+Label:Cyborg
+Output: 1. Along Came Polly  
+2. Scary Movie 2  
+3. Transformers  
+4. Eastern Promises  
+5. Silent Hill  
+6. Hooligans  
+7. The Last Kiss  
+8. Falling in Love  
+9. Evil Dead II  
+10. Body of Lies
+
+
+
+Label:Les vacances de Monsieur Hulot
+Output: 1. Bill & Ted's Excellent Adventure  
+2. The Quiet American  
+3. The Browning Version  
+4. The Glass House  
+5. El laberinto del fauno (Pan's Labyrinth)  
+6. Ong-bak  
+7. X2  
+8. The Naked Gun: From the Files of Police Squad!  
+9. The Weather Underground  
+10. Divorce Iranian Style
+
+
+
+Label:Me and You and Everyone We Know
+Output: Based on your mix of stylized crime/noir, animation/family comedy, and politically engaged drama, I’d recommend these from the candidate set:
+
+1. Jackie Brown — crime thriller with noirish style and strong dialogue.
+2. JFK — politically charged historical thriller.
+3. The Untouchables — crime drama with a strong ensemble.
+4. Lilo & Stitch — animated family comedy/adventure, like SpongeBob.
+5. Hostage — action/crime thriller; Bruce Willis connects to Sin City.
+6. Che: Part Two — political/historical drama; Benicio Del Toro connects to Sin City.
+7. Nixon — political/historical drama; shares Powers Boothe with Sin City.
+8. Fahrenheit 9/11 — documentary option for the real-world political angle.
+9. Thirteen Days — historical political thriller.
+10. The Hitch-Hiker — classic noir/crime thriller based on a true crime.
+
+
+
+Label:Ringu
+Output: 1. **Brazil** — dark sci-fi/comedy; connects to *Taxi Driver* via Robert De Niro and to *The Matrix* via dystopian sci-fi.
+2. **Alien** — classic sci-fi/horror that fits your interest in *Star Wars* and *The Matrix*.
+3. **The Siege** — political action-thriller with Denzel Washington, similar to *The Manchurian Candidate*.
+4. **Home for the Holidays** — 1990s family dramedy directed by Jodie Foster, linking back to *Taxi Driver*.
+5. **The Banger Sisters** — female-led comedy-drama with Susan Sarandon, connecting to *Anywhere But Here*.
+6. **Don’t Look Now** — atmospheric psychological thriller/art-house drama.
+7. **Wild at Heart** — dark, offbeat romance/crime film that matches your taste for edgy character stories.
+8. **The Plague Dogs** — darker animated drama, good if you’re open to adult animation alongside *Mulan* and *The Emperor’s New Groove*.
+9. **You Can Count on Me** — acclaimed indie character-driven drama.
+10. **El otro lado de la cama** — Spanish romantic musical comedy, fitting your interest in *Bride & Prejudice* and *La mala educación*.
+
+
+
+Label:Monty Python Live at the Hollywood Bowl
+Output: 1. The Ballad of Jack and Rose
+2. Before and After
+3. The Family Stone
+4. Twice in a Lifetime
+5. Revolver
+6. Class Action
+7. Heaven's Burning
+8. Domestic Disturbance
+9. Left Luggage
+10. Waco: The Rules of Engagement
+
+
+
+Label:Evan Almighty
+Output: 1. Goodfellas — crime drama matching Taxi Driver, Heat, Scarface, and Fight Club.
+2. Lucky You — poker/gambling drama closely aligned with Rounders.
+3. Disturbia — thriller with ties to Silent Hill and Jumper.
+4. Alien: Resurrection — sci-fi/action/horror fit with Iron Man, Death Race, and Silent Hill.
+5. Cinderella Man — historical sports drama matching Glory and other serious dramas.
+6. The Bucket List — comedy-drama balancing your mainstream comedy and drama tastes.
+7. King of Kings — religious/historical drama matching The Last Temptation of Christ, Dogma, and Religulous.
+8. Evan Almighty — comedy fit with Big Daddy, Get Smart, and Hancock.
+9. Good Luck Chuck — raunchy comedy similar to Superbad, Old School, and Zack and Miri Make a Porno.
+10. DysFunktional Family — documentary/stand-up comedy pick reflecting your interest in non-fiction comedy like Religulous.
+
+
+
+Label:Havoc
+Output: 1. Capote — true-crime journalism and psychological portraiture, closely aligned with Zodiac.
+2. The Assassination of Jesse James by the Coward Robert Ford — brooding crime/character drama.
+3. Rosemary’s Baby — psychological paranoia and dark mystery.
+4. Apt Pupil — disturbing psychological thriller about obsession.
+5. The Stepford Wives — satirical psychological thriller with paranoia themes.
+6. The Hand That Rocks the Cradle — tense domestic psychological thriller.
+7. The End of Violence — moody mystery/drama about violence, surveillance, and media.
+8. Far from Heaven — serious, socially conscious period drama in the vein of Babel.
+9. The Boys of Baraka — documentary recommendation based on your non-fiction interest from Fuck.
+10. Tibet: Cry of the Snow Lion — documentary with political and human-rights focus.
+
+
+
+Label:An Affair to Remember
+Output: 1. **The Third Man (1949)** — classic noir with the kind of acclaimed, atmospheric drama that fits your eclectic taste.
+2. **La nuit américaine / Day for Night (1973)** — a celebrated French auteur film about filmmaking, matching your interest in international cinema.
+3. **Gone Baby Gone (2007)** — a morally complex crime drama with social themes similar to *Crash* and *Hotel Rwanda*.
+4. **Donnie Darko (2001)** — psychological, cult-status cinema that pairs well with your interest in darker, mind-bending stories.
+5. **Spider (2002)** — a tense, psychological character study from David Cronenberg.
+6. **The Dark Crystal (1982)** — a fantasy adventure that echoes the imaginative world of *The Golden Voyage of Sinbad*.
+7. **Easy Rider (1969)** — a landmark counterculture road movie for someone comfortable with classic 1960s–70s cinema.
+8. **The Panic in Needle Park (1971)** — a gritty, realistic drama with strong performances.
+9. **Equus (1977)** — an intense psychological drama that fits your interest in complex, unsettling character stories.
+10. **This Boy’s Life (1993)** — a memoir-based coming-of-age drama, good if you’re drawn to real-life-inspired stories.
+
+
+
+Label:Oh, God! You Devil
+Output: Based on your mix of 1970s comedy, musical romance, and sports comedy, here are 10 recommendations from the candidate set:
+
+1. Holiday Inn — classic musical comedy/romance similar to *Grease*.
+2. The Fabulous Baker Boys — music-centered romance/drama.
+3. Love Actually — popular romantic comedy.
+4. Lover Come Back — classic romantic comedy.
+5. The Greatest Game Ever Played — sports drama to follow *The Longest Yard*.
+6. The Hammer — sports comedy.
+7. One Flew Over the Cuckoo’s Nest — 1970s comedy-drama/counterculture classic.
+8. High Spirits — comedy with romance and fantasy elements.
+9. Reno 911!: Miami — broad, irreverent comedy in the spirit of *Up in Smoke*.
+10. Breakin’ All the Rules — light romantic comedy.
+
+
+
+Label:Wild Hogs
+Output: 1. The Wrestler
+2. Final Destination 2
+3. Doom
+4. The Mask of Zorro
+5. Bad News Bears
+6. Revolution OS
+7. Freedom Downtime
+8. In the Bedroom
+9. Wild Hogs
+10. Dracula: Dead and Loving It
+
+
+
+Label:Naked Lunch
+Output: 1. **Braindead** — splatter horror-comedy with the same cult/gore/black-humor energy as *Koroshiya 1*.
+2. **Hudson Hawk** — offbeat cult action-comedy caper; fits the *Spaceballs*/*Rocketeer* genre-mixing vibe.
+3. **Dangan ranna** — Japanese cult action-crime comedy, connecting to *Koroshiya 1*’s absurd action edge.
+4. **Feast** — gory creature-feature horror-comedy with a cult, darkly funny tone.
+5. **Naked Lunch** — surreal, transgressive cult film for the weirder side of *Koroshiya 1*.
+6. **The King of Comedy** — dark, uncomfortable cult comedy with an offbeat showbiz angle.
+7. **Assault on Precinct 13** — lean cult action-thriller for genre-action appeal.
+8. **The Crimson Pirate** — tongue-in-cheek swashbuckling adventure, close to *The Rocketeer*’s old-fashioned pulp-adventure charm.
+9. **Johnny English** — spy-parody comedy, a natural match for *Spaceballs*.
+10. **Thunderbird 6** — cult sci-fi/family adventure that fits the *Rocketeer*/*Spaceballs* adventure-sci-fi overlap.
+
+
+
+Label:That's Entertainment!
+Output: 1. Dead Calm
+2. Superman III
+3. Speed 2: Cruise Control
+4. Coma
+5. The Freshman
+6. Grumpy Old Men
+7. The Philadelphia Story
+8. Vanishing Point
+9. Play Misty for Me
+10. The Specialist
+
+
+
+Label:Bullitt
+Output: 1. **Meet the Parents** — mainstream romantic comedy similar to *Just Friends* and *Little Nicky*.  
+2. **Sideways** — comedy-drama-romance that fits your mixed mainstream/dramatic taste.  
+3. **The Apartment** — classic romantic comedy-drama with broad appeal.  
+4. **Bad Santa** — dark comedy with a crime edge, bridging *Little Nicky* and *Scarface*.  
+5. **Heavy Weights** — family comedy from the same director as *Little Nicky*.  
+6. **Femme Fatale** — crime thriller from the same director as *Scarface*.  
+7. **Rope** — tense crime/thriller classic that fits your *Scarface* and *16 Blocks* interests.  
+8. **Dawn of the Dead** — horror/action pick connecting *Monster House* and *16 Blocks*.  
+9. **The Fox and the Hound** — animated family drama similar in appeal to *Monster House* and *Pay It Forward*.  
+10. **Sicko** — documentary recommendation based on your interest in real-life/socially driven stories like *Amistad* and *Pay It Forward*.
+
+
+
+Label:The Band Wagon
+Output: Based on your documentary-heavy viewing history and recent run of musicals, I’d recommend:
+
+1. I'm Not There.
+2. The Band Wagon
+3. The Last Horror Movie
+4. Dog Day Afternoon
+5. Totally F***ed Up
+6. La passion de Jeanne d'Arc
+7. Picnic at Hanging Rock
+8. La promesse
+9. Midnight Express
+10. Sister Act
+
+
+
+Label:Bottle Rocket
+Output: 1. **Dick (1999)** — 90s comedy with a Clueless/Austin Powers/Mallrats vibe.  
+2. **Nine Months (1995)** — romantic comedy that fits your Hugh Grant/Notting Hill/Bridget Jones streak.  
+3. **Forces of Nature (1999)** — mainstream road-trip rom-com similar to French Kiss and You’ve Got Mail.  
+4. **Best in Show (2000)** — witty ensemble comedy/mockumentary; good match for your broad comedy taste.  
+5. **The Rocketeer (1991)** — family-friendly adventure similar to Spider-Man, Jumanji, and The Mask of Zorro.  
+6. **The Omen (1976)** — classic horror fitting The Shining, The Birds, Poltergeist, and The Ring.  
+7. **Lethal Weapon (1987)** — popular 80s action film matching your mainstream action/adventure interests.  
+8. **American History X (1998)** — serious 90s drama in the vein of Sleepers, Good Will Hunting, and A Beautiful Mind.  
+9. **Bottle Rocket (1996)** — offbeat 90s comedy that pairs well with Mallrats and Eternal Sunshine.  
+10. **The Decline of Western Civilization Part III (1998)** — music documentary recommendation, fitting your music films and interest in real-life stories.
+
+
+
+Label:Zulu
+Output: 1. **The Maltese Falcon** — classic Bogart film noir, matching your noir/Bogart interests.
+2. **Looking for Richard** — documentary/educational pick aligned with your nonfiction interests.
+3. **Across the Pacific** — another Bogart/Huston noir-adjacent classic.
+4. **Seven Days in May** — classic political/social thriller.
+5. **Vera Drake** — social-realist period drama with true-life resonance.
+6. **Jeux interdits (Forbidden Games)** — acclaimed French war-era classic.
+7. **Zulu** — historical war epic in the vein of *King Rat* and *Europa Europa*.
+8. **The Producers** — classic comedy with crime/showbiz energy, akin to *The Lavender Hill Mob*.
+9. **Ripley’s Game** — crime/neo-noir thriller for your noir and heist-film streak.
+10. **Offside** — social/sports comedy-drama matching your sports and real-world social themes.
+
+
+
+Label:The Emperor's New Groove
+Output: 1. The Emperor's New Groove
+2. X2
+3. Lara Croft Tomb Raider: The Cradle of Life
+4. The Lost Boys
+5. Sweet Home Alabama
+6. Bean
+7. Clay Pigeons
+8. Trespass
+9. Fantastic Voyage
+10. The Rage: Carrie 2
+
+
+

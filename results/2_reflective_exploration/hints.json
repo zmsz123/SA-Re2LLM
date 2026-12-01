@@ -1,0 +1,23 @@
+[
+  "",
+  "*Persona over-inference:** Don't build a taste persona from a small, heterogeneous list — treat breadth as noise, not refinement.",
+  "*Base-rate neglect:** Weight popular, well-known candidates higher; assume mainstream picks are more probable than obscure ones.",
+  "*Genre-neighbor blindness:** Trace the spectacle/franchise thread (family animation, event movies), not only the prestige thread.",
+  "*Mode coverage:** Spread picks across modes (prestige, horror, comedy, blockbuster) — cover every mode at least once.",
+  "*Era/recency:** Cluster candidates by release era and favor the era adjacent to the most recent films.",
+  "*Explanation-over-prediction:** Estimate the next click probabilistically; don't rationalize a coherent narrative after the fact.",
+  "*Filter the candidate set to items matching the inferred era window first, then rank within it.**",
+  "*Genre-taxonomy:** Don't restrict to genres already present — generalize the action/thriller strand to adjacent adult genres (historical, war, espionage, crime).",
+  "*Star-driven adult mainstream:** Add a feature for star-led, mid-budget adult mainstream drama/thriller and score candidates on it.",
+  "*Model the user as eclectic, not canonical.** Weight the mid-tier and offbeat titles in the history as heavily as the famous ones.",
+  "*Mine the history for transgressive/adult threads.** Read sexual frankness and adult dysfunction as a signal, not as prestige drama.",
+  "*Reason thematically, not by metadata.** Trace emotional through-lines (loss, consequence, sacrifice) across the whole history.",
+  "*Target the gaps.** Look for candidates that are neither famous, nor genre-clean, nor recent — those are the ones you're likely to skip.",
+  "*Use the candidate set as a constraint.** Ask which candidate uniquely satisfies a rule; expect an obscure answer.",
+  "*Enumerate and test hypotheses.** List candidate rules (director, actor, decade, country, rating, keyword, theme) and check each against the candidates.",
+  "*Era + movement + director** — Reason jointly about era, movement, and director affinity.",
+  "*Distinguish \"comfortable with subtitles\" from \"prefers subtitles\"** — don't let tolerance become preference.",
+  "*Behavior:** Form a session narrative (e.g., mainstream rentals plus a classic backfill) before ranking.",
+  "*Dark/supernatural thread:** Treat macabre, ghostly, and unsettling tones in the history as real signals, not just \"dark comedy.\"",
+  "*Ensemble signal** — Treat ensemble-driven, character-actor films as a major pattern, not a minor one; prioritize candidates built around a cast of ordinary people."
+]
