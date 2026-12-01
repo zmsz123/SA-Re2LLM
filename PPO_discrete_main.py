@@ -1,326 +1,193 @@
-import torch
-import numpy as np
-from torch.utils.tensorboard import SummaryWriter
-import gym
 import argparse
-from normalization import Normalization, RewardScaling
-from replaybuffer import ReplayBuffer
-from ppo_discrete import PPO_discrete
-import pdb
+import hashlib
 import json
+from pathlib import Path
 import random
-from gym import spaces
-import pickle
-import pandas as pd
-import torch.nn as nn
-from transformers import BertTokenizer, BertModel
-import warnings
-import openai
-import os
-import time
-warnings.filterwarnings("ignore", category=UserWarning)
-from transformers import logging
-logging.set_verbosity_error()
+import sys
+from types import SimpleNamespace
+import numpy as np
+import torch
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'course_impl'))
+from re2llm_data import load_assets
+from fresh_recommendations import Recommendations
+from replaybuffer import ReplayBuffer
+from ppo_discrete import PPO_discrete, DEVICE
 
 
-class GPTenv(gym.Env): #bandit
-    def __init__(self, args): #item size
-        self.dataset = args.dataset
-
-        self.observation_space = spaces.Box(low=-np.inf, high=np.inf, shape=(768,), dtype=np.float32)
-        self.state = None
-        with open("./"+self.dataset+"/example_train.txt", "rb") as file:
-            self.data = list(pickle.load(file))
-        with open('./'+self.dataset+'/example_train_text.json', 'r') as file:
-            self.txtdata = json.load(file)
-        with open('./'+self.dataset+'/example_train_base.txt', 'r', encoding='ISO-8859-1') as file:
-            self.base = file.read()
-        self.count = None
-        self.shufflelist = list(range(500))
-        with open('./'+self.dataset+'/hints.json','r') as file:
-            self.hint_set = json.load(file)
-        self.action_space = spaces.Discrete(len(self.hint_set))
-        self._max_episode_steps = 500
-        self.tokenizer = BertTokenizer.from_pretrained('JiaqiLee/imdb-finetuned-bert-base-uncased')
-        self.model = BertModel.from_pretrained('JiaqiLee/imdb-finetuned-bert-base-uncased', output_loading_info=False)
-        if self.dataset == 'movie':
-            self.movie_df = pd.read_csv('./movie/movies.dat', delimiter='\t', encoding='ISO-8859-1')
-            self.director_df = pd.read_csv('./movie/movie_directors.dat', delimiter='\t', encoding='ISO-8859-1')
-            self.country_df = pd.read_csv('./movie/movie_countries.dat', delimiter='\t', encoding='ISO-8859-1')
-            self.actor_df = pd.read_csv('./movie/movie_actors.dat', delimiter='\t', encoding='ISO-8859-1')
-            self.genre_df = pd.read_csv('./movie/movie_genres.dat', delimiter='\t', encoding='ISO-8859-1')
-        elif self.dataset =='game':
-            with open('./game/num_to_title.json', 'r') as file:
-                self.n2t = json.load(file)
-            with open('./game/title_to_attr.json', 'r') as file:
-                self.t2a = json.load(file)
-        else:
-            print('Unknown domain!!')
-
-    def get_reward(self, prompt, label):
-        openai.api_key = 'YOURKEY'
-        def get_completion(prompt, model="GPT-MODEL-NAME"):
-            messages = [{"role": "assistant", "content": prompt}]
-            response = openai.ChatCompletion.create(
-                model=model,
-                messages=messages,
-                temperature=0
-            )
-            return response.choices[0].message["content"]
-
-        for delay_secs in (2 ** x for x in range(0, 10)):
-            try:
-                prompt = prompt
-                response = get_completion(prompt)
-                break
-            except openai.OpenAIError as e:
-                randomness_collision_avoidance = random.randint(0, 1000) / 1000.0
-                sleep_dur = delay_secs + randomness_collision_avoidance
-                print(f"Error: {e}. Retrying in {round(sleep_dur, 2)} seconds.")
-                time.sleep(sleep_dur)
-                continue
-
-        output_list = [line.split('. ')[-1].strip() for line in response.strip().split('\n') if line]
-        basetxt = self.base.strip().split('\n\n\n\n')[self.shufflelist[self.count]].split('\nOutput: ')[-1]
-        base_list = [line.split('. ')[-1].strip() for line in basetxt.strip().split('\n') if line]
-        try:
-            basendcg = 1/(np.log2((base_list.index(label)+1)+1))
-        except ValueError:
-            basendcg = 0
-        try:
-            ndcg = 1/(np.log2((output_list.index(label)+1)+1))
-        except ValueError:
-            ndcg = 0
-        reward = ndcg - basendcg
-
-        return reward
-
-
-    def step(self, action):
-        flag = False
-        hint = ""
-        if action != 0:
-            hint = " Hint: " + self.hint_set[action]
-        prompt = self.txtdata[self.shufflelist[self.count]]['prompt'] +" Use numbered bullet points." + hint
-        label = self.txtdata[self.shufflelist[self.count]]['label']
-        reward = self.get_reward(prompt, label)
-        self.count += 1
-        if self.count == 500:
-            flag = True
-        else:
-            if self.dataset == 'movie':
-                self.state = self.get_embedding_for_movies(self.shufflelist[self.count])
-            elif self.dataset == 'game':
-                self.state = self.get_embedding_for_games(self.shufflelist[self.count])
-
-        return self.state, reward, flag, None
+class GPTenv:
+    """Official shuffled-session reset/step contract; current data and API adapters."""
+    def __init__(self,args,api,split_name):
+        folder=ROOT/'artifacts/original_re2llm'
+        split=json.loads((folder/'split.json').read_text(encoding='utf-8'))
+        _,_,data,_=load_assets()
+        lookup={s.id:s for s in data['train']}
+        self.ids=split[split_name]
+        self.samples={i:lookup[i] for i in self.ids}
+        name='basic_train_final.json' if split_name=='train' else 'basic_validation_final.json'
+        basic=json.loads((folder/name).read_text(encoding='utf-8'))
+        cache=torch.load(folder/'mean_states.pt',map_location='cpu',weights_only=True)
+        if any(x['split_asset_digest']!=split['asset_digest'] for x in (basic,cache)):
+            raise RuntimeError('Input versions differ')
+        self.basic={r['id']:r for r in basic['records']}
+        self.states={i:v.numpy() for i,v in zip(cache['ids'],cache['states'])}
+        if set(self.basic)!=set(self.ids):raise RuntimeError('Basic IDs differ')
+        self.shufflelist=list(self.ids)
+        self.count=None;self.state=None;self.api=api;self.records=[]
+        self.observation_space=SimpleNamespace(shape=(768,))
+        self.action_space=SimpleNamespace(n=21)
+        self._max_episode_steps=len(self.ids)
 
     def reset(self):
         random.shuffle(self.shufflelist)
-        self.count = 0
-        if self.dataset == 'movie':
-            self.state = self.get_embedding_for_movies(self.shufflelist[self.count])
-        elif self.dataset =='game':
-            self.state = self.get_embedding_for_games(self.shufflelist[self.count])
-        else:
-            print('Unknown domain')
-
+        self.count=0
+        self.state=self.states[self.shufflelist[0]]
         return self.state
 
-    def close(self):
-        return None
+    def step(self,action):
+        action=int(action)
+        ident=self.shufflelist[self.count]
+        output=self.api.get([(self.samples[ident],action)],self.basic)[0]
+        reward=output['NDCG@10']-self.basic[ident]['NDCG@10']
+        self.last_record={'id':ident,'action':action,'reward':reward,
+          'metrics':{m:output[m] for m in ('HR@5','HR@10','NDCG@5','NDCG@10')}}
+        self.records.append(self.last_record)
+        self.count+=1;done=self.count==self._max_episode_steps
+        if not done:self.state=self.states[self.shufflelist[self.count]]
+        return self.state,reward,done,None
 
 
-
-    def get_embedding_for_games(self, i):
-        def get_game_text(num):
-            cats = '; '.join(self.t2a[self.n2t[str(num)]]['category'])
-            main_cat = self.t2a[self.n2t[str(num)]]['main_cat'][0]
-            brand = self.t2a[self.n2t[str(num)]]['brand'][0]
-            felen = len(self.t2a[self.n2t[str(num)]]['feature'])
-            if felen > 0:
-                fe = self.t2a[self.n2t[str(num)]]['feature'][random.randint(0, felen - 1)]
-            else:
-                fe = 'Unknown'
-            delen = len(self.t2a[self.n2t[str(num)]]['description'])
-            if delen > 0:
-                de = self.t2a[self.n2t[str(num)]]['description'][random.randint(0, delen - 1)]
-            else:
-                de = 'Unknown'
-            text = 'Category: ' + cats + '. Main category: ' + main_cat + '. Brand: ' + brand + '. Feature: ' + fe + '. Description: ' + de + '.'
-            return text[:512]
-
-        def generate_txt_embeddings(input_text):
-            inputs = self.tokenizer(input_text, return_tensors="pt", padding=True, truncation=True)
-            with torch.no_grad():
-                outputs = self.model(**inputs)
-            return outputs.last_hidden_state.mean(dim=1)  # Averaging token embeddings
-        embs = []
-        for each in self.data[i][0]:
-            embs.append(generate_txt_embeddings(get_game_text(str(each))))
-
-            return torch.mean(torch.stack(embs), dim=0).numpy()  # 768#torch.cat(all_movie_embeddings, dim=0)   # n, 768
-
-        self.state = get_avg_embedding(self.data[idx][0])
-        return self.state
-
-
-    def get_embedding_for_movies(self, i):  # i is the index of self.data
-
-        def get_genre_sequence(idx, data):
-            all_genre = []
-            for each in data[idx][0]:
-                genre_ = self.genre_df.loc[self.genre_df['movieID'] == each, 'genre'].values
-                all_genre.append(list(genre_))
-            return all_genre
-
-        def get_year_sequence(idx, data):
-            all_year = []
-            for each in data[idx][0]:
-                year_ = self.movie_df.loc[self.movie_df['id'] == each, 'year'].values[0]
-                all_year.append(year_)
-            return all_year
-
-        def get_director_sequence(idx, data):
-            director_list = []
-            for each in data[idx][0]:
-                if each in self.director_df['movieID'].values:
-                    director = self.director_df.loc[self.director_df['movieID'] == each, 'directorName'].values[0]
-                    director_list.append(director)
-            return director_list
-
-        def get_country_sequence(idx, data):
-            country_list = []
-            for each in data[idx][0]:
-                country = self.country_df.loc[self.country_df['movieID'] == each, 'country'].values[0]
-                country_list.append(country)
-            return country_list
-
-        def get_actors_by_ranking(movie_id, dataframe):
-            movie_actors = dataframe[dataframe['movieID'] == movie_id]
-            sorted_actors = movie_actors.sort_values(by='ranking')
-            actor_names_sorted = sorted_actors['actorName'].tolist()
-            return actor_names_sorted[:4]
-
-        def get_actor_sequence(idx, data):
-            actors_lists = []
-            for each in data[idx][0]:
-                actors_list = get_actors_by_ranking(each, self.actor_df)
-                actors_lists.append(actors_list)
-            return actors_lists
-
-        def get_title_sequence(idx, data):
-            all_title = []
-            for each in data[idx][0]:
-                title_ = self.movie_df.loc[self.movie_df['id'] == each, 'title'].values
-                all_title.append(list(title_))
-            return all_title
-
-        genres_list = get_genre_sequence(i, self.data)
-        production_years_list = get_year_sequence(i, self.data)
-        director_names_list = get_director_sequence(i, self.data)
-        actor_names_list = get_actor_sequence(i, self.data)
-        country_list = get_country_sequence(i, self.data)
-        title_list = get_title_sequence(i, self.data)
-
-        def prepare_input(genres, director, actors, country, year, title):
-            genres_str = ', '.join(genres)
-            actors_str = ', '.join(actors)
-            input_text = f"Genres: {genres_str}; Director: {director}; Actors: {actors_str}; Country: {country}; Year: {year}; Title: {title}"
-            return input_text
-
-        def generate_embeddings(input_text):
-            inputs = self.tokenizer(input_text, return_tensors="pt", padding=True, truncation=True)
-            with torch.no_grad():
-                outputs = self.model(**inputs)
-            return outputs.last_hidden_state.mean(dim=1)  # Averaging token embeddings
-
-        all_movie_embeddings = []
-        for genres, production_years, director_names, actors, country, title in zip(genres_list, production_years_list,
-                                                                             director_names_list, actor_names_list,
-                                                                             country_list, title_list):
-
-            input_text = prepare_input(genres, director_names, actors, country, production_years, title)
-            embedding = generate_embeddings(input_text)
-
-            all_movie_embeddings.append(embedding)
-       # pdb.set_trace()
-        return torch.mean(torch.stack(all_movie_embeddings), dim=0).numpy()
-
-
-def evaluate_policy(env, agent):
-    times = 3
-    evaluate_reward = 0
-    for _ in range(times):
-        s = env.reset()
-        done = False
-        episode_reward = 0
+def evaluate_policy(env,agent):
+    records=[];rewards=[]
+    for _ in range(3):  # Author's three evaluation passes, independent validation sessions.
+        s=env.reset();done=False;episode_reward=0
         while not done:
-            a = agent.evaluate(s)
-            s_, r, done, _ = env.step(a)
-            episode_reward += r
-            s = s_
-        evaluate_reward += episode_reward
-
-    return evaluate_reward / times
-
-
-def main(args, number, seed):
-    env = GPTenv(args)
-    env_evaluate = GPTenv(args)
+            a=agent.evaluate(s)
+            s_,r,done,_=env.step(a)
+            episode_reward+=r;s=s_
+            records.append(env.last_record)
+        rewards.append(episode_reward)
+    return float(np.mean(rewards)),{m:float(np.mean([r['metrics'][m] for r in records]))
+        for m in ('HR@5','HR@10','NDCG@5','NDCG@10')},records
 
 
-    env.seed(seed)
-    env.action_space.seed(seed)
-    env_evaluate.seed(seed)
-    env_evaluate.action_space.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
+def main(args,number,seed):
+    if args.dataset!='movie':raise ValueError('This adapter supports Movie only')
+    if args.max_train_steps<32 or args.max_train_steps%32 or args.evaluate_freq<1:
+        raise ValueError('Positive multiple-of-32 training budget and positive evaluation frequency required')
+    if args.api_limit<0 or args.stop_after is not None and (args.stop_after<32 or args.stop_after%32):
+        raise ValueError('Invalid API limit or stop-after (multiple of 32 required)')
+    random.seed(seed);np.random.seed(seed);torch.manual_seed(seed);torch.set_num_threads(4)
+    hp=(ROOT/args.hints_path).resolve();hints=json.loads(hp.read_text(encoding='utf-8'))
+    if len(hints)!=21 or hints[0]!='' or any(not isinstance(h,str) or not h.strip() for h in hints[1:]):
+        raise ValueError('Require 20 Hints plus empty action 0')
+    hh=hashlib.sha256(hp.read_bytes()).hexdigest()
+    folder=ROOT/'artifacts/original_re2llm'
+    run=folder/f'author_entry_fresh_seed{seed}_steps{args.max_train_steps}_{hh[:12]}'
+    basic=json.loads((folder/'basic_train_final.json').read_text(encoding='utf-8'))
+    api=Recommendations(hints,basic,args.api_limit,run)
+    env=GPTenv(args,api,'train');env_evaluate=GPTenv(args,api,'validation')
+    args.state_dim=768;args.action_dim=21;args.max_episode_steps=env._max_episode_steps
+    agent=PPO_discrete(args)
+    s=env.states[env.ids[0]];a,lp=agent.choose_action(s)
+    with torch.no_grad():p=agent.actor(torch.as_tensor(s).reshape(1,768)).cpu().numpy()[0]
+    if not np.isclose(p.sum(),1) or not np.isclose(lp,np.log(p[a]),atol=1e-5):
+        raise RuntimeError('Action/logprob mismatch')
+    print(f'官方入口适配：训练 {len(env.ids)}，验证 {len(env_evaluate.ids)}；原始 BERT 均值状态。',flush=True)
+    print(f'总步数预算 {args.max_train_steps}；初始学习率 {args.lr_a}；线性衰减={args.use_lr_decay}；Hint库：{hp}',flush=True)
+    print('固定 Basic；每次重新请求，含空 Hint；不读取推荐缓存。',flush=True)
+    if args.check:
+        print('离线检查通过；未调用 API、未训练、未创建新实验。');return
+    torch.manual_seed(seed);agent=PPO_discrete(args)
+    run.mkdir(parents=True,exist_ok=True)
+    paths=[Path(__file__),ROOT/'upstream/ppo_discrete.py',ROOT/'upstream/replaybuffer.py',
+        ROOT/'course_impl/re2llm_data.py',ROOT/'course_impl/fresh_recommendations.py',
+        folder/'split.json',folder/'mean_states.pt',folder/'basic_train_final.json',folder/'basic_validation_final.json']
+    config={k:v for k,v in vars(args).items() if k not in ('api_limit','stop_after','check','hints_path')}
+    protocol={'config':config,'hints':hints,'hint_hash':hh,
+      'signatures':{str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},
+      'scope':'Official loop structure; fixed Basic, fresh requests; DeepSeek; 400/96 split',
+      'differences':['Already documented device/action-probability corrections',
+        'Frozen BERT mean states and verified 400-session training split',
+        'Independent validation instead of author train-data evaluation; three passes retained',
+        'Current parser and one format retry; explicit API cap/checkpoints/raw response log']}
+    checkpoint=run/'latest.pt';replay_buffer=ReplayBuffer(args)
+    total_steps=0;last_eval=0;best=float('-inf');logs=[];pending=[]
+    if checkpoint.exists():
+        saved=torch.load(checkpoint,map_location=DEVICE,weights_only=False)
+        if saved['protocol']!=protocol:
+            # Permit only the documented serialization fix; compare all other protocol fields exactly.
+            fix_path=ROOT/'provenance/json_action_fix.json'
+            previous=json.loads(json.dumps(saved['protocol']))
+            fix=json.loads(fix_path.read_text(encoding='utf-8')) if fix_path.exists() else {'files':{}}
+            for name,change in fix['files'].items():
+                key=name if name in previous['signatures'] else name.replace('/',chr(92))
+                if (previous['signatures'].get(key) in [change['old_sha256']]+change.get('compatible_previous_sha256',[])
+                        and protocol['signatures'].get(key)==change.get('new_sha256')):
+                    previous['signatures'][key]=change['new_sha256']
+            if previous!=protocol:raise RuntimeError('Protocol changed beyond documented JSON fix; refusing to mix runs')
+            print('允许恢复：已记录的输出处理修正；训练超参数和已有权重不变。',flush=True)
+        agent.actor.load_state_dict(saved['actor']);agent.critic.load_state_dict(saved['critic'])
+        agent.optimizer_actor.load_state_dict(saved['actor_optimizer']);agent.optimizer_critic.load_state_dict(saved['critic_optimizer'])
+        total_steps,last_eval,best,logs,pending=[saved[k] for k in ('total_steps','last_eval','best','logs','pending')]
+        replay_buffer.__dict__.update(saved['buffer'])
+        env.shufflelist=saved['order'];env.count=saved['cursor']
+        if env.count is not None:env.state=env.states[env.shufflelist[min(env.count,len(env.ids)-1)]]
+        random.setstate(saved['random_rng']);np.random.set_state(saved['numpy_rng']);torch.set_rng_state(saved['torch_rng'].cpu())
+        if torch.cuda.is_available():torch.cuda.set_rng_state_all(saved['cuda_rng'])
+        print('恢复训练：',total_steps,flush=True)
 
-    args.state_dim = env.observation_space.shape[0]
-    args.action_dim = env.action_space.n
-    args.max_episode_steps = env._max_episode_steps
-    print("state_dim={}".format(args.state_dim))
-    print("action_dim={}".format(args.action_dim))
-    print("max_episode_steps={}".format(args.max_episode_steps))
+    def persist():
+        payload={'protocol':protocol,'actor':agent.actor.state_dict(),'critic':agent.critic.state_dict(),
+          'actor_optimizer':agent.optimizer_actor.state_dict(),'critic_optimizer':agent.optimizer_critic.state_dict(),
+          'total_steps':total_steps,'last_eval':last_eval,'best':best,'logs':logs,'pending':pending,
+          'buffer':vars(replay_buffer),'order':env.shufflelist,'cursor':env.count,
+          'random_rng':random.getstate(),'numpy_rng':np.random.get_state(),'torch_rng':torch.get_rng_state(),
+          'cuda_rng':torch.cuda.get_rng_state_all() if torch.cuda.is_available() else []}
+        temp=checkpoint.with_suffix('.tmp');torch.save(payload,temp);temp.replace(checkpoint)
+        (run/'training_log.json').write_text(json.dumps(logs,ensure_ascii=False,indent=2),encoding='utf-8')
 
-    evaluate_num = 0
-    evaluate_rewards = []
-    total_steps = 0
+    def validate():
+        nonlocal best,last_eval
+        persist()
+        reward,metrics,records=evaluate_policy(env_evaluate,agent)
+        result={'steps':total_steps,'metrics':metrics,'mean_episode_reward':reward,'records':records}
+        (run/f'validation_{total_steps}.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+        if metrics['NDCG@10']>best:
+            best=metrics['NDCG@10']
+            torch.save({'actor':agent.actor.state_dict(),'critic':agent.critic.state_dict(),
+                'steps':total_steps,'metrics':metrics,'protocol':protocol},run/'best.pt')
+        last_eval=total_steps;persist()
+        print('验证集：',metrics,flush=True)
 
-    replay_buffer = ReplayBuffer(args)
-    agent = PPO_discrete(args)
-    while total_steps < args.max_train_steps:
-        s = env.reset()
-        episode_steps = 0
-        done = False
-        while not done:
-            episode_steps += 1
-            a, a_logprob = agent.choose_action(s)
-            s_, r, done, _ = env.step(a)
-            if done and episode_steps != args.max_episode_steps:
-                dw = True
-            else:
-                dw = False
-            replay_buffer.store(s, a, a_logprob, r, s_, dw, done)
-            s = s_
-            total_steps += 1
-
-            if replay_buffer.count == args.batch_size:
-                agent.update(replay_buffer, total_steps)
-                replay_buffer.count = 0
-            if total_steps % args.evaluate_freq == 0:
-                print('evaluation...')
-                evaluate_num += 1
-                evaluate_reward = evaluate_policy(env_evaluate, agent)
-                evaluate_rewards.append(evaluate_reward)
-                print("evaluate_num:{} \t evaluate_reward:{} \t".format(evaluate_num, evaluate_reward))
-                if evaluate_num % args.save_freq == 0:
-                    np.save('./data_train/PPO_discrete_number_{}_seed_{}.npy'.format(number, seed), np.array(evaluate_rewards))
-                    agent.save(evaluate_num)
-            else:
-                print(f"{int(args.evaluate_freq - total_steps % args.evaluate_freq)} more steps before evaluation")
-
+    (run/'protocol.json').write_text(json.dumps(protocol,ensure_ascii=False,indent=2),encoding='utf-8')
+    persist()
+    end=min(args.max_train_steps,total_steps+args.stop_after) if args.stop_after else args.max_train_steps
+    try:
+        if total_steps and total_steps%args.evaluate_freq==0 and last_eval!=total_steps:validate()
+        while total_steps<end:
+            s=env.reset() if env.count is None or env.count==env._max_episode_steps else env.state
+            episode_steps=env.count;done=False
+            while not done and total_steps<end:
+                episode_steps+=1
+                a,a_logprob=agent.choose_action(s)
+                s_,r,done,_=env.step(a)
+                dw=bool(done and episode_steps!=args.max_episode_steps)
+                replay_buffer.store(s,a,a_logprob,r,s_,dw,done)
+                pending.append(env.last_record);s=s_;total_steps+=1
+                if replay_buffer.count==args.batch_size:
+                    agent.update(replay_buffer,total_steps)
+                    record={'steps':total_steps,'sample_ids':[x['id'] for x in pending],
+                      'actions':[x['action'] for x in pending],'rewards':[x['reward'] for x in pending],
+                      'new_api_requests_this_invocation':api.calls,**agent.last_update}
+                    logs.append(record);pending=[];replay_buffer.count=0;persist()
+                    print(f'PPO更新 {total_steps}/{args.max_train_steps}；平均奖励 {np.mean(record["rewards"]):+.4f}；新请求 {api.calls}。',flush=True)
+                if total_steps%args.evaluate_freq==0 and last_eval!=total_steps:validate()
+        persist()
+    except RuntimeError as error:
+        print('暂停：',str(error),'；已提交步数以 latest.pt 为准；未提交交互在恢复时重新请求。',flush=True)
+    print('本次新请求：',api.calls,'；目录：',run,flush=True)
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser("Hyperparameter Setting for Re2LLM")
@@ -349,6 +216,11 @@ if __name__ == '__main__':
     parser.add_argument("--savedir", type=str, default='test_model', help="name-saved-model")
     parser.add_argument("--dataset", type=str, default='movie', help="movie or game")
 
+    parser.add_argument('--check', action='store_true')
+    parser.add_argument('--api-limit', type=int, default=0)
+    parser.add_argument('--stop-after', type=int)
+    parser.add_argument('--seed', type=int, default=0)
+    parser.add_argument('--hints-path', default='upstream/movie/hints.json')
     args = parser.parse_args()
     env_index = 1
-    main(args,  number=1, seed=0)
+    main(args, number=1, seed=args.seed)
